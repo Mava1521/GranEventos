@@ -315,11 +315,11 @@
       }
 
       .navbar-experiences .nav-item {
-        color: #222222;
+        color: white;
       }
 
       .navbar-experiences .lang-selector button {
-        color: #222222;
+        color: white;
       }
 
       .navbar-experiences .lang-selector button.active {

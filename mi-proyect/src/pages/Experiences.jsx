@@ -13,7 +13,7 @@ import {
 import { useTranslation } from "react-i18next";
 import "../styles/Experiences.css";
 import PanelSol from '../assets/PanleSol.jpg';
-import FormulaHero from '../assets/FormulaHero.jpeg';
+import FormulaHero from '../assets/foto12.png';
 
 const Formula = () => {
   const { t } = useTranslation();

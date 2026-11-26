@@ -24,12 +24,12 @@ const CORPORATE_IMAGES = {
   projects: [
     ibero,
     circus,
-    evento,
     CumbreAmericas,
     EXMA,
     BID,
     Teleton,
     PosicionesPresidenciales,
+    evento,
   ],
   cta: CorporativeHero,
 };
@@ -199,7 +199,7 @@ export default function Corporate() {
           <p>{t('corporate.hero.description')}</p>
 
           <Link
-            to="/proyectos"
+            to="/nuevas-tecnologias"
             className="corporate-button"
           >
             {t('corporate.hero.button')}

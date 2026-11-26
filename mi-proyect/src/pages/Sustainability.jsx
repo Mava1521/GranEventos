@@ -12,7 +12,7 @@ import EventsBg from '../assets/Card1.jpg';
 import IndustryBg from '../assets/card2.jpg';
 import ScenarioBg from '../assets/card3.jpg';
 import CommitmentBg from '../assets/Lush.png';
-import PanelSolar from '../assets/Nature.png';
+import PanelSolar from '../assets/foto2.jpeg';
 import Renobable from '../assets/Renobable.png';
 import Carga from '../assets/Carga.jpg';
 
@@ -20,7 +20,7 @@ export default function Sustainability() {
   const { t } = useTranslation();
   const [activeNews, setActiveNews] = useState(0);
 
-  // Arreglo de noticias con su respectivo enlace (href) individual y externo
+
   const newsItems = [
     {
       id: 'solar-energy',
@@ -30,7 +30,7 @@ export default function Sustainability() {
       description: t('sustainability.news.solar.description'),
       image: PanelSolar,
       imageAlt: t('sustainability.news.solar.imageAlt'),
-      href: 'https://ambientesolar.com.co/reducir-la-huella-de-carbono-empresarial/', 
+      href: 'https://greenly.earth/en-gb/blog/industries/sustainable-concert-tours-which-artists-care-the-most', 
     },
     {
       id: 'battery-storage',
@@ -40,7 +40,7 @@ export default function Sustainability() {
       description: t('sustainability.news.batteries.description'),
       image: Carga,
       imageAlt: t('sustainability.news.batteries.imageAlt'),
-      href: 'https://www.acenrenewables.com/2025/08/renewable-energy-technology-and-innovation/', // Enlace específico de almacenamiento en baterías (puedes ajustarlo por tu fuente real)
+      href: 'https://www.acenrenewables.com/2025/08/renewable-energy-technology-and-innovation/', 
     },
     {
       id: 'clean-energy-trends-2026',
@@ -50,7 +50,7 @@ export default function Sustainability() {
       description: t('sustainability.news.trends.description'),
       image: Renobable,
       imageAlt: t('sustainability.news.trends.imageAlt'),
-      href: 'https://www.tatapower.com/blogs/renewable-energy-trends-in-2026-what-is-ahead-and-beyond', // Enlace específico de tendencias de energía limpia (puedes ajustarlo por tu fuente real)
+      href: 'https://www.tatapower.com/blogs/renewable-energy-trends-in-2026-what-is-ahead-and-beyond',
     },
   ];
 

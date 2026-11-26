@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import '../styles/Services.css';
 
-import ServiceHero from '../assets/ServiceHero.jpg';
+import ServiceHero from '../assets/foto7.png';
 import plantas from '../assets/Plantas.jpg';
 import diseño from '../assets/Diseno.jpg';
 import transformadores from '../assets/Transformadores.jpg';

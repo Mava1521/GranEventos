@@ -4,5 +4,7 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/GranEventos/', // <-- Agregada la 's' al final
+  base: '/GranEventos/', 
+  assetsInclude: ['**/*.heic', '**/*.HEIC'],
+
 })

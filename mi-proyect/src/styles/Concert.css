@@ -456,10 +456,10 @@
 .concert-project-card:hover {
   transform: translateY(-3px);
   border-color: var(--concert-yellow);
-}
+} 
 
 .concert-project-card__image {
-  height: 112px;
+  height: 205px; 
   overflow: hidden;
 }
 
@@ -468,6 +468,7 @@
   height: 100%;
   display: block;
   object-fit: cover;
+  object-position: center 15%; 
   transition: transform 0.45s ease;
 }
 

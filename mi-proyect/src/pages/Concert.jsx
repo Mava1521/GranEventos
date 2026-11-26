@@ -16,7 +16,7 @@ import Beyonce from '../assets/beyonce.webp';
 import TheWeekend from '../assets/weekend.jpg';
 import Coldplay from '../assets/coldplay.jpg';
 import KarolG from '../assets/karolg.jpg';
-import Shakira from '../assets/shakira.webp';
+import Shakira from '../assets/shakira.avif';
 import BTS from '../assets/BTS.jpg';
 
 /*
@@ -81,6 +81,41 @@ const projects = [
     title: 'BTS',
     location: 'Bogotá, 2026',
     image: BTS,
+  },{
+    id: 9 ,
+    title:'BTS',
+    location: 'Bogotá, 2026',
+    image:BTS,
+  },
+  {
+    id: 10,
+    title: '',
+    location: '',
+    image: Shakira,
+  },
+  {
+    id: 11,
+    title: '',
+    location: '',
+    image : KarolG,
+  },
+  {
+    id: 12,
+    title: '',
+    location: '',
+    image: KarolG,
+  },
+  {
+    id: 13,
+    title: '',
+    location: '',
+    image: KarolG,
+  },
+  {
+    id: 14,
+    title: '',
+    location: '',
+    image: KarolG,
   },
 ];
 
