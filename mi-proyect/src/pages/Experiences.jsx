@@ -100,6 +100,18 @@ const Formula = () => {
 
         </div>
 
+        {/* FRASE FIRMA A LA DERECHA */}
+        <aside className="formula-hero__tagline" aria-label={t("energySolutions.tagline.line1")}>
+          <span className="formula-hero__tagline-bar" aria-hidden="true" />
+          <p className="formula-hero__tagline-text">
+            <span>{t("energySolutions.tagline.line1")}</span>
+            <span>{t("energySolutions.tagline.line2")}</span>
+            <span>{t("energySolutions.tagline.line3")}</span>
+            <span>{t("energySolutions.tagline.line4")}</span>
+            <span>{t("energySolutions.tagline.line5")}</span>
+          </p>
+        </aside>
+
       </section>
 
 

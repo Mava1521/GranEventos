@@ -262,6 +262,18 @@ export default function Concert() {
             </Link>
           </div>
         </div>
+
+        {/* FRASE FIRMA A LA DERECHA */}
+        <aside className="concert-hero__tagline" aria-label={t('concert.tagline.line1')}>
+          <span className="concert-hero__tagline-bar" aria-hidden="true" />
+          <p className="concert-hero__tagline-text">
+            <span>{t('concert.tagline.line1')}</span>
+            <span>{t('concert.tagline.line2')}</span>
+            <span>{t('concert.tagline.line3')}</span>
+            <span>{t('concert.tagline.line4')}</span>
+            <span>{t('concert.tagline.line5')}</span>
+          </p>
+        </aside>
       </section>
 
       {/* ======================================================

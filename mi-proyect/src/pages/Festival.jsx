@@ -83,6 +83,18 @@ export default function Festival() {
             </Link>
           </div>
         </div>
+
+        {/* FRASE FIRMA DENTRO DEL HERO (ARRIBA A LA DERECHA) */}
+        <aside className="festival-hero__tagline" aria-label={t('festival.tagline.line1')}>
+          <span className="festival-hero__tagline-bar" aria-hidden="true" />
+          <p className="festival-hero__tagline-text">
+            <span>{t('festival.tagline.line1')}</span>
+            <span>{t('festival.tagline.line2')}</span>
+            <span>{t('festival.tagline.line3')}</span>
+            <span>{t('festival.tagline.line4')}</span>
+            <span>{t('festival.tagline.line5')}</span>
+          </p>
+        </aside>
       </section>
 
       {/* =====================================================

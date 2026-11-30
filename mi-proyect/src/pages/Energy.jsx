@@ -83,6 +83,7 @@ const Energy = () => {
     <main className="energy-page">
 
       {/* 01. HERO */}
+      {/* 01. HERO */}
       <section className="energy-hero">
         <div className="energy-hero__image">
           <img
@@ -91,7 +92,6 @@ const Energy = () => {
             fetchPriority="high"
           />
         </div>
-        
 
         <div className="energy-hero__overlay">
           <div className="energy-container energy-hero__content">
@@ -112,6 +112,18 @@ const Energy = () => {
             </Link>
           </div>
         </div>
+
+        {/* FRASE FIRMA A LA DERECHA */}
+        <aside className="energy-hero__tagline" aria-label={t('energy.tagline.line1')}>
+          <span className="energy-hero__tagline-bar" aria-hidden="true" />
+          <p className="energy-hero__tagline-text">
+            <span>{t('energy.tagline.line1')}</span>
+            <span>{t('energy.tagline.line2')}</span>
+            <span>{t('energy.tagline.line3')}</span>
+            <span>{t('energy.tagline.line4')}</span>
+            <span>{t('energy.tagline.line5')}</span>
+          </p>
+        </aside>
       </section>
 
       {/* 02. DOS MUNDOS */}

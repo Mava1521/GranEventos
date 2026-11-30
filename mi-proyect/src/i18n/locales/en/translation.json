@@ -643,6 +643,13 @@
       "viewProjectAria": "View project {{title}}",
       "prevProjectAria": "Previous project",
       "nextProjectAria": "Next project"
+    },
+    "tagline": {
+      "line1": "WE LEAVE",
+      "line2": "A MARK",
+      "line3": "WITHOUT",
+      "line4": "HARMING THE",
+      "line5": "PLANET"
     }
   },
   "concert": {
@@ -711,6 +718,13 @@
       "title2": "CONCERT.",
       "description": "Tell us your idea and our team will get in touch with you.",
       "button": "CONTACT"
+    },
+    "tagline": {
+      "line1": "WE LEAVE",
+      "line2": "A MARK",
+      "line3": "WITHOUT",
+      "line4": "HARMING THE",
+      "line5": "PLANET"
     }
   },
   "corporate": {
@@ -783,6 +797,13 @@
           "client": "Global Client",
           "imageAlt": "Technical staging for corporate event"
         }
+      },
+      "tagline": {
+        "line1": "WE LEAVE",
+        "line2": "A MARK",
+        "line3": "WITHOUT",
+        "line4": "HARMING THE",
+        "line5": "PLANET"
       }
     },
     "clients": {
@@ -795,6 +816,7 @@
       "button": "Contact us",
       "imageAlt": "Large event with stage and professional lighting"
     }
+    
   },
   "zeroEnergy": {
     "hero": {
@@ -828,6 +850,13 @@
       "title": "Together for a greener planet",
       "description": "We keep moving towards a cleaner future, with responsible energy and commitment at every event.",
       "button": "Let's talk about your next project"
+    },
+    "tagline": {
+      "line1": "WE LEAVE",
+      "line2": "A MARK",
+      "line3": "WITHOUT",
+      "line4": "HARMING THE",
+      "line5": "PLANET"
     }
   },
   "energy": {
@@ -880,6 +909,13 @@
         "title": "Together for a more sustainable planet",
         "description": "Innovation, energy and commitment to a better future.",
         "button": "Contact us"
+      },
+      "tagline": {
+        "line1": "WE LEAVE",
+        "line2": "A MARK",
+        "line3": "WITHOUT",
+        "line4": "HARMING THE",
+        "line5": "PLANET"
       }
     },
   "energySolutions": {
@@ -912,6 +948,13 @@
       "solar": "Solar panels",
       "battery": "Battery storage",
       "hybrid": "Hybrid solutions"
+    },
+    "tagline": {
+      "line1": "WE LEAVE",
+      "line2": "A MARK",
+      "line3": "WITHOUT",
+      "line4": "HARMING THE",
+      "line5": "PLANET"
     }
   },
   "jobs": {

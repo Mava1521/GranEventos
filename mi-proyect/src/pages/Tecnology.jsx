@@ -73,6 +73,17 @@ const Tecnology = () => {
             </Link>
           </div>
         </div>
+
+        <aside className="technology-hero__tagline" aria-label={t("zeroEnergy.tagline.line1")}>
+          <span className="technology-hero__tagline-bar" aria-hidden="true" />
+          <p className="technology-hero__tagline-text">
+            <span>{t("zeroEnergy.tagline.line1")}</span>
+            <span>{t("zeroEnergy.tagline.line2")}</span>
+            <span>{t("zeroEnergy.tagline.line3")}</span>
+            <span>{t("zeroEnergy.tagline.line4")}</span>
+            <span>{t("zeroEnergy.tagline.line5")}</span>
+          </p>
+        </aside>
       </section>
 
 

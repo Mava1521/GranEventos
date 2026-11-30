@@ -1,4 +1,3 @@
-
 /* ============================================================
    ENERGY PAGE — GRAN EVENTOS
    Diseño sostenible | Responsive | UX/UI
@@ -24,7 +23,7 @@
   box-sizing: border-box;
 }
 
-.energy-container {
+.energy-page .energy-container {
   width: min(1200px, calc(100% - 56px));
   margin-inline: auto;
 }
@@ -38,34 +37,34 @@
   line-height: 1.05;
 }
 
-.energy-page p {
+.energy-page p:not(.energy-hero__tagline-text) {
   margin: 0;
   line-height: 1.55;
 }
 
-.energy-eyebrow {
+.energy-page .energy-eyebrow {
   display: block;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.4px;
   text-transform: uppercase;
-  color: white;
+  color: #ffffff;
 }
 
-.energy-eyebrow2 {
+.energy-page .energy-eyebrow2 {
   display: block;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.4px;
   text-transform: uppercase;
-  color: black;
+  color: #000000;
 }
 
 /* ============================================================
    BUTTONS
    ============================================================ */
 
-.energy-button {
+.energy-page .energy-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -74,7 +73,7 @@
   padding: 9px 17px;
   border-radius: 30px;
   background: var(--energy-gold);
-  color: #111;
+  color: #111111;
   font-size: 10px;
   font-weight: 800;
   text-decoration: none;
@@ -84,17 +83,17 @@
     transform 0.25s ease;
 }
 
-.energy-button:hover {
+.energy-page .energy-button:hover {
   background: var(--energy-green);
   transform: translateY(-2px);
 }
 
-.energy-button:focus-visible {
+.energy-page .energy-button:focus-visible {
   outline: 3px solid var(--energy-green);
   outline-offset: 4px;
 }
 
-.energy-button span {
+.energy-page .energy-button span {
   font-size: 15px;
   line-height: 1;
 }
@@ -103,7 +102,7 @@
    01. HERO
    ============================================================ */
 
-.energy-hero {
+.energy-page .energy-hero {
   position: relative;
   isolation: isolate;
   width: 100%;
@@ -113,9 +112,7 @@
   background-color: #080909;
 }
 
-/* Contenedor de imagen */
-
-.energy-hero__image {
+.energy-page .energy-hero__image {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -124,9 +121,7 @@
   overflow: hidden;
 }
 
-/* Imagen */
-
-.energy-hero__image img {
+.energy-page .energy-hero__image img {
   display: block;
   width: 100%;
   height: 100%;
@@ -134,9 +129,7 @@
   object-position: center center;
 }
 
-/* Degradado para legibilidad */
-
-.energy-hero__image::after {
+.energy-page .energy-hero__image::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -150,121 +143,149 @@
   pointer-events: none;
 }
 
-/* Contenido */
-
-.energy-hero__overlay {
+.energy-page .energy-hero__overlay {
   position: relative;
   width: 100%;
   height: 100%;
-  z-index: 1;
+  z-index: 2;
   display: flex;
   align-items: flex-start;
 }
 
-
-.energy-hero__content {
+.energy-page .energy-hero__content {
   position: relative;
   z-index: 2;
   width: 100%;
   max-width: 100%;
   margin: 0;
   padding: 150px 43px 10px;
-  box-sizing: border-box;
 }
 
-/* Título */
-
-.energy-hero__content h1 {
+.energy-page .energy-hero__content h1 {
   max-width: 440px;
-
   font-size: clamp(43px, 4.4vw, 59px);
   line-height: 0.98;
-
   margin: 10px 0 13px;
-
-  color: white;
+  color: #ffffff;
 }
 
-.energy-hero__content h1 span {
+.energy-page .energy-hero__content h1 span {
   display: block;
   color: var(--energy-green);
 }
 
-/* Descripción */
-
-.energy-hero__content p {
+.energy-page .energy-hero__content p {
   max-width: 350px;
-
   font-size: 12px;
   line-height: 1.6;
-
-  color: white;
+  color: #ffffff;
 }
 
+/* ============================================================
+   FRASE FIRMA EN HERO
+   ============================================================ */
+
+.energy-page .energy-hero__tagline {
+  position: absolute;
+  top: 52%;
+  right: 43px;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: auto;
+  max-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.energy-page .energy-hero__tagline-bar {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background-color: var(--energy-gold);
+}
+
+.energy-page .energy-hero__tagline-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin: 0;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 2px;
+  text-align: right;
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+}
+
+.energy-page .energy-hero__tagline-text span {
+  display: block;
+}
 
 /* ============================================================
    02. LA FUERZA DE DOS MUNDOS
    ============================================================ */
 
-.energy-worlds {
+.energy-page .energy-worlds {
   background: var(--energy-light);
 }
 
-.energy-worlds__content {
+.energy-page .energy-worlds__content {
   min-height: 245px;
 }
 
-.energy-worlds__inner {
+.energy-page .energy-worlds__inner {
   width: 100%;
   max-width: none;
   margin: 0;
   padding: 0;
-
   display: grid;
   grid-template-columns: 43.7% 56.3%;
   gap: 0;
   align-items: stretch;
 }
 
-/* Texto */
-
-.energy-worlds__text {
+.energy-page .energy-worlds__text {
   display: flex;
   flex-direction: column;
   justify-content: center;
-
-  padding: 35px 35px 35px
-    max(28px, calc((100vw - 1200px) / 2));
+  padding: 35px 35px 35px max(28px, calc((100vw - 1200px) / 2));
 }
 
-.energy-worlds__text h2 {
+.energy-page .energy-worlds__text h2 {
   font-size: clamp(27px, 3vw, 39px);
   max-width: 320px;
   margin: 8px 0 12px;
 }
 
-.energy-worlds__text p {
+.energy-page .energy-worlds__text p {
   font-size: 12px;
   max-width: 360px;
   color: #424242;
 }
 
-.energy-worlds__image {
+.energy-page .energy-worlds__image {
   width: 100%;
   height: 245px;
   min-width: 0;
   overflow: hidden;
 }
 
-.energy-worlds__image img {
+.energy-page .energy-worlds__image img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
+  transition: transform 0.35s ease;
 }
 
-.energy-worlds__image:hover img {
+.energy-page .energy-worlds__image:hover img {
   transform: scale(1.035);
 }
 
@@ -272,38 +293,38 @@
    03. SOLUCIÓN HÍBRIDA
    ============================================================ */
 
-.energy-hybrid {
+.energy-page .energy-hybrid {
   background: var(--energy-black);
-  color: white;
+  color: #ffffff;
   padding: 32px 0 35px;
 }
 
-.energy-section-heading {
+.energy-page .energy-section-heading {
   text-align: center;
   margin-bottom: 24px;
 }
 
-.energy-section-heading h2 {
+.energy-page .energy-section-heading h2 {
   font-size: clamp(23px, 3vw, 32px);
 }
 
-.energy-section-heading--dark span {
+.energy-page .energy-section-heading--dark span {
   display: block;
   font-size: 10px;
-  color: #fff;
+  color: #ffffff;
   letter-spacing: 1px;
   font-weight: 600;
   margin-bottom: 5px;
 }
 
-.energy-hybrid__items {
+.energy-page .energy-hybrid__items {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: clamp(18px, 5vw, 75px);
 }
 
-.energy-hybrid__item {
+.energy-page .energy-hybrid__item {
   flex: 1;
   max-width: 210px;
   text-align: center;
@@ -312,35 +333,35 @@
   align-items: center;
 }
 
-.energy-hybrid__icon {
+.energy-page .energy-hybrid__icon {
   width: 49px;
   height: 49px;
   display: grid;
   place-items: center;
-  color: white;
+  color: #ffffff;
   margin-bottom: 10px;
 }
 
-.energy-hybrid__icon--gold {
+.energy-page .energy-hybrid__icon--gold {
   color: var(--energy-gold);
 }
 
-.energy-hybrid__icon--yellow {
+.energy-page .energy-hybrid__icon--yellow {
   color: var(--energy-green);
 }
 
-.energy-hybrid__item h3 {
+.energy-page .energy-hybrid__item h3 {
   font-size: 14px;
   margin-bottom: 5px;
 }
 
-.energy-hybrid__item p {
+.energy-page .energy-hybrid__item p {
   font-size: 10px;
   color: #c5c5c5;
   max-width: 170px;
 }
 
-.energy-hybrid__operator {
+.energy-page .energy-hybrid__operator {
   color: var(--energy-gold);
   font-size: 25px;
   font-weight: 700;
@@ -351,25 +372,25 @@
    04. BENEFICIOS
    ============================================================ */
 
-.energy-benefits {
+.energy-page .energy-benefits {
   padding: 35px 0 38px;
   background: #f0f1f1;
 }
 
-.energy-benefits .energy-section-heading {
+.energy-page .energy-benefits .energy-section-heading {
   margin-bottom: 25px;
 }
 
-.energy-benefits__grid {
+.energy-page .energy-benefits__grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
 
-.energy-benefit-card {
+.energy-page .energy-benefit-card {
   min-height: 130px;
   padding: 20px 14px;
-  background: white;
+  background: #ffffff;
   border: 1px solid rgba(0, 0, 0, 0.045);
   border-radius: 12px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
@@ -384,16 +405,16 @@
     box-shadow 0.3s ease;
 }
 
-.energy-benefit-card:hover {
+.energy-page .energy-benefit-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 9px 22px rgba(0, 0, 0, 0.11);
 }
 
-.energy-benefit-card__icon {
+.energy-page .energy-benefit-card__icon {
   color: #83ad13;
 }
 
-.energy-benefit-card h3 {
+.energy-page .energy-benefit-card h3 {
   font-family: 'Inter', sans-serif;
   text-transform: none;
   font-size: 12px;
@@ -406,41 +427,37 @@
    05. ENERGÍA PARA GRANDES ESCENARIOS
    ============================================================ */
 
-.energy-scenarios {
+.energy-page .energy-scenarios {
   min-height: 190px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   background: var(--energy-black);
-  color: white;
+  color: #ffffff;
 }
 
-.energy-scenarios__content {
+.energy-page .energy-scenarios__content {
   display: flex;
   align-items: center;
   padding-block: 30px;
 }
 
-.energy-scenarios__text {
-  padding-left: max(
-    0px,
-    calc(var(--energy-content-left) - (100vw - min(1200px, 100vw - 56px)) / 2)
-  );
+.energy-page .energy-scenarios__text {
   padding-right: 24px;
 }
 
-.energy-scenarios__text h2 {
+.energy-page .energy-scenarios__text h2 {
   font-size: clamp(25px, 3vw, 35px);
   margin: 7px 0 10px;
 }
 
-.energy-scenarios__text p {
+.energy-page .energy-scenarios__text p {
   font-size: 11px;
   color: #e0e0e0;
   max-width: 400px;
   margin-bottom: 13px;
 }
 
-.energy-scenarios__image {
+.energy-page .energy-scenarios__image {
   position: relative;
   width: 100%;
   height: 100%;
@@ -448,7 +465,7 @@
   overflow: hidden;
 }
 
-.energy-scenarios__image img {
+.energy-page .energy-scenarios__image img {
   display: block;
   width: 100%;
   height: 100%;
@@ -461,148 +478,135 @@
    06. SOSTENIBILIDAD
    ============================================================ */
 
-    .energy-sustainability {
-      position: relative;
-      isolation: isolate;
-      min-height: 165px;
-      overflow: hidden;
-      background-color: #172014;
-    }
+.energy-page .energy-sustainability {
+  position: relative;
+  isolation: isolate;
+  min-height: 165px;
+  overflow: hidden;
+  background-color: #172014;
+}
 
-    /* Imagen de fondo */
+.energy-page .energy-sustainability__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
 
-    .energy-sustainability__image {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 0;
-      overflow: hidden;
-      pointer-events: none;
-    }
+.energy-page .energy-sustainability__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+}
 
-    .energy-sustainability__image img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 55%;
-    }
+.energy-page .energy-sustainability__image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 15, 5, 0.83),
+    rgba(8, 15, 5, 0.42),
+    rgba(8, 15, 5, 0.12)
+  );
+  pointer-events: none;
+}
 
-    /* Capa de contraste */
+.energy-page .energy-sustainability__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding-block: 23px;
+}
 
-    .energy-sustainability__image::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      background: linear-gradient(
-        90deg,
-        rgba(8, 15, 5, 0.83),
-        rgba(8, 15, 5, 0.42),
-        rgba(8, 15, 5, 0.12)
-      );
-      pointer-events: none;
-    }
+.energy-page .energy-sustainability__text {
+  position: relative;
+  z-index: 2;
+}
 
-    /* Contenido por encima de la imagen */
+.energy-page .energy-sustainability__text h2 {
+  font-size: clamp(20px, 2.8vw, 30px);
+  margin-bottom: 7px;
+  color: #ffffff;
+}
 
-    .energy-sustainability__content {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      align-items: center;
-      gap: 25px;
-      padding-block: 23px;
-    }
-
-    /* Textos */
-
-    .energy-sustainability__text {
-      position: relative;
-      z-index: 2;
-    }
-
-    .energy-sustainability__text h2 {
-      font-size: clamp(20px, 2.8vw, 30px);
-      margin-bottom: 7px;
-      color: white;
-    }
-
-    .energy-sustainability__text p {
-      font-size: 11px;
-      color: #f0f0f0;
-      margin-bottom: 12px;
-    }
+.energy-page .energy-sustainability__text p {
+  font-size: 11px;
+  color: #f0f0f0;
+  margin-bottom: 12px;
+}
 
 /* ============================================================
    RESPONSIVE — TABLETS
    ============================================================ */
 
 @media (max-width: 900px) {
-  .energy-container {
+  .energy-page .energy-container {
     width: calc(100% - 44px);
   }
 
-   .energy-hero {
-      height: 540px;
-      min-height: 540px;
-    }
-    .energy-hero__image img {
-     object-position: 58% center;
-    }
+  .energy-page .energy-hero {
+    height: 540px;
+    min-height: 540px;
+  }
 
-  .energy-hero__content {
-  width: 100%;
-  padding: 125px 20px 10px;
-  box-sizing: border-box;
-}
+  .energy-page .energy-hero__image img {
+    object-position: 58% center;
+  }
 
-  .energy-hero__content h1 {
+  .energy-page .energy-hero__content {
+    width: 100%;
+    padding: 125px 20px 10px;
+  }
+
+  .energy-page .energy-hero__content h1 {
     font-size: clamp(42px, 6vw, 54px);
     max-width: 390px;
   }
 
-  .energy-worlds__content {
+  .energy-page .energy-worlds__content {
     min-height: 220px;
   }
 
-  .energy-hero__leaf {
-    right: 1%;
-    width: 270px;
-  }
-
-  .energy-worlds__inner {
+  .energy-page .energy-worlds__inner {
     grid-template-columns: 43% 57%;
   }
 
-  .energy-worlds__text {
+  .energy-page .energy-worlds__text {
     padding: 25px 20px 25px 28px;
   }
 
-  .energy-worlds__image {
+  .energy-page .energy-worlds__image {
     height: 220px;
   }
 
-  .energy-hybrid__items {
+  .energy-page .energy-hybrid__items {
     gap: 18px;
   }
 
-  .energy-benefits__grid {
+  .energy-page .energy-benefits__grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 15px;
   }
 
-  .energy-benefit-card {
+  .energy-page .energy-benefit-card {
     min-height: 115px;
   }
 
-  .energy-scenarios {
+  .energy-page .energy-scenarios {
     min-height: 220px;
   }
 
-  .energy-scenarios__image,
-  .energy-scenarios__image img {
+  .energy-page .energy-scenarios__image,
+  .energy-page .energy-scenarios__image img {
     min-height: 220px;
   }
 }
@@ -612,20 +616,20 @@
    ============================================================ */
 
 @media (max-width: 600px) {
-  .energy-container {
+  .energy-page .energy-container {
     width: calc(100% - 36px);
   }
 
-   .energy-hero {
+  .energy-page .energy-hero {
     height: 570px;
     min-height: 570px;
   }
 
-  .energy-hero__image img {
+  .energy-page .energy-hero__image img {
     object-position: 58% center;
   }
 
-  .energy-hero__image::after {
+  .energy-page .energy-hero__image::after {
     background: linear-gradient(
       90deg,
       rgba(0, 0, 0, 0.78),
@@ -633,189 +637,173 @@
     );
   }
 
- .energy-hero__content {
+  .energy-page .energy-hero__content {
     width: 100%;
     padding: 125px 20px 10px;
-    box-sizing: border-box;
   }
 
-  .energy-hero__content h1 {
+  .energy-page .energy-hero__content h1 {
     max-width: 340px;
     font-size: clamp(39px, 10vw, 47px);
     line-height: 0.99;
-    color: white;
+    color: #ffffff;
   }
 
-  .energy-hero__content p {
+  .energy-page .energy-hero__content p {
     max-width: 280px;
     font-size: 11px;
-    color: white;
+    color: #ffffff;
   }
 
-  .energy-hero__leaf {
-    width: 190px;
-    right: -25px;
-    top: 8%;
-    opacity: 0.7;
+  .energy-page .energy-hero__tagline {
+    top: auto;
+    bottom: 24px;
+    right: 20px;
+    transform: none;
   }
 
-  /* Dos mundos */
+  .energy-page .energy-hero__tagline-text {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
 
-  .energy-worlds__content {
+  .energy-page .energy-worlds__content {
     min-height: auto;
   }
 
-  .energy-worlds__inner {
+  .energy-page .energy-worlds__inner {
     display: flex;
     flex-direction: column;
     width: 100%;
     gap: 0;
   }
 
-  .energy-worlds__text {
+  .energy-page .energy-worlds__text {
     width: 100%;
     padding: 27px 18px 22px;
   }
 
-  .energy-worlds__image {
+  .energy-page .energy-worlds__image {
     width: 100%;
     height: 220px;
   }
 
-  .energy-worlds__text h2 {
+  .energy-page .energy-worlds__text h2 {
     font-size: 30px;
   }
 
-  .energy-worlds__text p {
+  .energy-page .energy-worlds__text p {
     font-size: 11px;
   }
 
-  /* Solución híbrida */
-
-  .energy-hybrid {
+  .energy-page .energy-hybrid {
     padding: 29px 0;
   }
 
-  .energy-section-heading {
+  .energy-page .energy-section-heading {
     margin-bottom: 20px;
   }
 
-  .energy-hybrid__items {
+  .energy-page .energy-hybrid__items {
     flex-direction: column;
     gap: 9px;
   }
 
-  .energy-hybrid__item {
+  .energy-page .energy-hybrid__item {
     width: 100%;
     max-width: none;
   }
 
-  .energy-hybrid__icon {
+  .energy-page .energy-hybrid__icon {
     margin-bottom: 4px;
   }
 
-  .energy-hybrid__item h3 {
+  .energy-page .energy-hybrid__item h3 {
     font-size: 13px;
   }
 
-  .energy-hybrid__item p {
+  .energy-page .energy-hybrid__item p {
     font-size: 10px;
   }
 
-  .energy-hybrid__operator {
+  .energy-page .energy-hybrid__operator {
     font-size: 22px;
     line-height: 1;
   }
 
-  /* Beneficios */
-
-  .energy-benefits {
+  .energy-page .energy-benefits {
     padding: 30px 0;
   }
 
-  .energy-benefits__grid {
+  .energy-page .energy-benefits__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
 
-  .energy-benefit-card {
+  .energy-page .energy-benefit-card {
     min-height: 125px;
     padding: 15px 9px;
     gap: 8px;
   }
 
-  .energy-benefit-card h3 {
+  .energy-page .energy-benefit-card h3 {
     font-size: 10px;
   }
 
-  /* Escenarios */
-
-  .energy-scenarios {
+  .energy-page .energy-scenarios {
     display: flex;
     flex-direction: column;
   }
 
-  .energy-scenarios__content {
+  .energy-page .energy-scenarios__content {
     padding: 28px 0;
   }
 
-  .energy-scenarios__text {
+  .energy-page .energy-scenarios__text {
     padding: 0;
     width: calc(100% - 36px);
     margin-inline: auto;
   }
 
-  .energy-scenarios__text h2 {
+  .energy-page .energy-scenarios__text h2 {
     font-size: 29px;
   }
 
-  .energy-scenarios__text p {
+  .energy-page .energy-scenarios__text p {
     font-size: 11px;
   }
 
-  .energy-scenarios__image {
+  .energy-page .energy-scenarios__image {
     width: 100%;
     height: 210px;
   }
 
-  .energy-scenarios__image img {
+  .energy-page .energy-scenarios__image img {
     min-height: 210px;
   }
 
-  /* Sostenibilidad */
-
-  .energy-sustainability {
+  .energy-page .energy-sustainability {
     min-height: 170px;
   }
 
-  .energy-sustainability__image img {
+  .energy-page .energy-sustainability__image img {
     object-position: center;
   }
 
-  .energy-sustainability__content {
+  .energy-page .energy-sustainability__content {
     gap: 12px;
     padding-block: 25px;
   }
 
-  .energy-sustainability__symbol {
-    width: 47px;
-    height: 47px;
-  }
-
-  .energy-sustainability__symbol svg {
-    width: 45px;
-    height: 45px;
-  }
-
-  .energy-sustainability__text h2 {
+  .energy-page .energy-sustainability__text h2 {
     font-size: 19px;
   }
 
-  .energy-sustainability__text p {
+  .energy-page .energy-sustainability__text p {
     font-size: 10px;
   }
 
-  .energy-button {
+  .energy-page .energy-button {
     font-size: 9px;
     padding: 8px 13px;
   }

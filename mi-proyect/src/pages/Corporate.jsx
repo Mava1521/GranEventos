@@ -170,7 +170,7 @@ export default function Corporate() {
     <main className="corporate-page">
 
       {/* ======================================================
-          01. HERO
+1. HERO
       ====================================================== */}
 
       <section className="corporate-hero">
@@ -207,6 +207,18 @@ export default function Corporate() {
           </Link>
 
         </div>
+
+        {/* FRASE FIRMA A LA DERECHA */}
+        <aside className="corporate-hero__tagline" aria-label={t('corporate.tagline.line1')}>
+          <span className="corporate-hero__tagline-bar" aria-hidden="true" />
+          <p className="corporate-hero__tagline-text">
+            <span>{t('corporate.tagline.line1')}</span>
+            <span>{t('corporate.tagline.line2')}</span>
+            <span>{t('corporate.tagline.line3')}</span>
+            <span>{t('corporate.tagline.line4')}</span>
+            <span>{t('corporate.tagline.line5')}</span>
+          </p>
+        </aside>
 
         <div className="corporate-hero__decoration" aria-hidden="true" />
 

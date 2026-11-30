@@ -643,6 +643,13 @@
       "viewProjectAria": "Ver proyecto {{title}}",
       "prevProjectAria": "Proyecto anterior",
       "nextProjectAria": "Siguiente proyecto"
+    },
+    "tagline": {
+      "line1": "DEJAMOS",
+      "line2": "HUELLA",
+      "line3": "SIN",
+      "line4": "DAÑAR AL",
+      "line5": "PLANETA"
     }
   },
   "concert": {
@@ -711,6 +718,13 @@
       "title2": "CONCIERTO.",
       "description": "Cuéntanos tu idea y nuestro equipo se pondrá en contacto contigo.",
       "button": "CONTACTO"
+    },
+    "tagline": {
+      "line1": "DEJAMOS",
+      "line2": "HUELLA",
+      "line3": "SIN",
+      "line4": "DAÑAR AL",
+      "line5": "PLANETA"
     }
   },
   "corporate": {
@@ -794,6 +808,13 @@
       "highlight": "energía sin límites.",
       "button": "Contáctanos",
       "imageAlt": "Gran evento con escenario e iluminación profesional"
+    },
+    "tagline": {
+      "line1": "DEJAMOS",
+      "line2": "HUELLA",
+      "line3": "SIN",
+      "line4": "DAÑAR AL",
+      "line5": "PLANETA"
     }
   },
   "zeroEnergy": {
@@ -828,6 +849,13 @@
       "title": "Juntos por un planeta más verde",
       "description": "Seguimos avanzando hacia un futuro más limpio, con energía responsable y compromiso en cada evento.",
       "button": "Hablemos de tu próximo proyecto"
+    },
+    "tagline": {
+      "line1": "DEJAMOS",
+      "line2": "HUELLA",
+      "line3": "SIN",
+      "line4": "DAÑAR AL",
+      "line5": "PLANETA"
     }
   },
   "energy": {
@@ -880,6 +908,13 @@
         "title": "Juntos por un planeta más sostenible",
         "description": "Innovación, energía y compromiso para un futuro mejor.",
         "button": "Contáctanos"
+      },
+      "tagline": {
+        "line1": "DEJAMOS",
+        "line2": "HUELLA",
+        "line3": "SIN",
+        "line4": "DAÑAR AL",
+        "line5": "PLANETA"
       }
     },
     "energySolutions": {
@@ -912,6 +947,13 @@
         "solar": "Paneles solares",
         "battery": "Almacenamiento de baterías",
         "hybrid": "Soluciones híbridas"
+      },
+      "tagline": {
+        "line1": "DEJAMOS",
+        "line2": "HUELLA",
+        "line3": "SIN",
+        "line4": "DAÑAR AL",
+        "line5": "PLANETA"
       }
     },
     "jobs": {

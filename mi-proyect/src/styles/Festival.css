@@ -24,6 +24,59 @@
   box-sizing: border-box;
 }
 
+.festival-page .festival-hero {
+  position: relative;
+  min-height: 780px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--festival-black);
+}
+
+.festival-page .festival-hero__tagline {
+  position: absolute;
+  top: 120px;
+  right: 40px;
+  z-index: 10;
+  width: auto;
+  max-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: rgba(7, 11, 12, 0.55);
+  pointer-events: none;
+}
+
+.festival-page .festival-hero__tagline-bar {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background-color: var(--festival-yellow);
+}
+
+.festival-page p.festival-hero__tagline-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin: 0;
+  color: var(--festival-white);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 2px;
+  text-align: right;
+  text-transform: uppercase;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+}
+
+.festival-page .festival-hero__tagline-text span {
+  display: block;
+}
+
 
 /* =========================================================
    CONTAINER
@@ -612,6 +665,10 @@ s
     min-height: 570px;
   }
 
+  .festival-page .festival-hero__tagline {
+    top: 105px;
+    right: 20px;
+  }
 
   .festival-section-heading {
     grid-template-columns: 1fr;
@@ -672,6 +729,17 @@ s
 
   .festival-hero {
     min-height: 620px;
+  }
+
+  .festival-page .festival-hero__tagline {
+    top: 24px;
+    right: 20px;
+    padding: 8px 10px;
+  }
+
+  .festival-page p.festival-hero__tagline-text {
+    font-size: 8px;
+    letter-spacing: 1.5px;
   }
 
 
