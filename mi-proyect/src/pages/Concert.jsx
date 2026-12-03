@@ -207,156 +207,156 @@ function ConcertIcon({ type }) {
  * ============================================================
  */
 
-export default function Concert() {
-  const { t } = useTranslation();
-  const [projectOffset, setProjectOffset] = useState(0);
+    export default function Concert() {
+      const { t } = useTranslation();
+      const [projectOffset , setProjectOffset] = useState(0);
 
-  const visibleProjects = projects.map((_, index) => {
-    return projects[(index + projectOffset) % projects.length];
-  });
+      const visibleProjects = projects.map((_, index) => {
+        return projects[(index + projectOffset) % projects.length];
+      });
 
-  const handlePrevious = () => {
-    setProjectOffset((current) =>
-      current === 0 ? projects.length - 1 : current - 1
-    );
-  };
+      const handlePrevious = () => {
+        setProjectOffset((current) =>
+          current === 0 ? projects.length - 1 : current - 1
+        );
+      };
 
-  const handleNext = () => {
-    setProjectOffset((current) => (current + 1) % projects.length);
-  };
+      const handleNext = () => {
+        setProjectOffset((current) => (current + 1) % projects.length);
+      };
 
-  return (
-    <main className="concert-page">
-      {/* ======================================================
-          HERO
-      ====================================================== */}
-      <section className="concert-hero">
-        <div className="concert-hero__image" aria-hidden="true">
-          <img src={HeroConcert} alt={t('concert.hero.bgAlt')} className="concert-hero__bg-img" />
-        </div>
-
-        <div className="concert-hero__gradient" aria-hidden="true" />
-
-        <div className="concert-container concert-hero__content">
-          <div className="concert-hero__text">
-            <div className="concert-label">
-              <span>/</span>
-              {t('concert.hero.eyebrow')}
-            </div>
-
-            <h1 className="concert-hero__title">
-              {t('concert.hero.title1')}{' '}
-              <span>{t('concert.hero.title2')}</span>{' '}
-              <strong>{t('concert.hero.title3')}</strong>
-            </h1>
-
-            <p className="concert-hero__description">
-              {t('concert.hero.description')}
-            </p>
-
-            <span className="concert-yellow-line" aria-hidden="true" />
-
-            <Link to="/nuevas-tecnologias" className="concert-main-link">
-              {t('concert.hero.discoverBtn')}
-              <span aria-hidden="true">→</span>
-            </Link>
+    return (
+      <main className="concert-page">
+        {/* ======================================================
+            HERO
+        ====================================================== */}
+        <section className="concert-hero">
+          <div className="concert-hero__image" aria-hidden="true">
+            <img src={HeroConcert} alt={t('concert.hero.bgAlt')} className="concert-hero__bg-img" />
           </div>
-        </div>
 
-        {/* FRASE FIRMA A LA DERECHA */}
-        <aside className="concert-hero__tagline" aria-label={t('concert.tagline.line1')}>
-          <span className="concert-hero__tagline-bar" aria-hidden="true" />
-          <p className="concert-hero__tagline-text">
-            <span>{t('concert.tagline.line1')}</span>
-            <span>{t('concert.tagline.line2')}</span>
-            <span>{t('concert.tagline.line3')}</span>
-            <span>{t('concert.tagline.line4')}</span>
-            <span>{t('concert.tagline.line5')}</span>
-          </p>
-        </aside>
-      </section>
+          <div className="concert-hero__gradient" aria-hidden="true" />
 
-      {/* ======================================================
-          PROYECTOS
-      ====================================================== */}
-      <section className="concert-projects">
-        <div className="concert-container">
-          <header className="concert-projects__header">
-            <div>
+          <div className="concert-container concert-hero__content">
+            <div className="concert-hero__text">
               <div className="concert-label">
                 <span>/</span>
-                {t('concert.projects.eyebrow')}
+                {t('concert.hero.eyebrow')}
+              </div>
+
+              <h1 className="concert-hero__title">
+                {t('concert.hero.title1')}{' '}
+                <span>{t('concert.hero.title2')}</span>{' '}
+                <strong>{t('concert.hero.title3')}</strong>
+              </h1>
+
+              <p className="concert-hero__description">
+                {t('concert.hero.description')}
+              </p>
+
+              <span className="concert-yellow-line" aria-hidden="true" />
+
+              <Link to="/nuevas-tecnologias" className="concert-main-link">
+                {t('concert.hero.discoverBtn')}
+                <span aria-hidden="true">→</span>
+              </Link>
+            </div>
+          </div>
+
+          {/* FRASE FIRMA A LA DERECHA */}
+          <aside className="concert-hero__tagline" aria-label={t('concert.tagline.line1')}>
+            <span className="concert-hero__tagline-bar" aria-hidden="true" />
+            <p className="concert-hero__tagline-text">
+              <span>{t('concert.tagline.line1')}</span>
+              <span>{t('concert.tagline.line2')}</span>
+              <span>{t('concert.tagline.line3')}</span>
+              <span>{t('concert.tagline.line4')}</span>
+              <span>{t('concert.tagline.line5')}</span>
+            </p>
+          </aside>
+        </section>
+
+        {/* ======================================================
+            PROYECTOS
+        ====================================================== */}
+        <section className="concert-projects">
+          <div className="concert-container">
+            <header className="concert-projects__header">
+              <div>
+                <div className="concert-label">
+                  <span>/</span>
+                  {t('concert.projects.eyebrow')}
+                </div>
+                <h2>
+                  {t('concert.projects.title')}<span>.</span>
+                </h2>
+              </div>
+
+              <div className="concert-projects__controls">
+                <button type="button" onClick={handlePrevious} aria-label={t('concert.projects.prevAria')}>
+                  ←
+                </button>
+                <span>01 / 04</span>
+                <button type="button" onClick={handleNext} aria-label={t('concert.projects.nextAria')}>
+                  →
+                </button>
+              </div>
+            </header>
+
+            <div className="concert-projects-grid">
+              {visibleProjects.map((project) => (
+                <article className="concert-project-card" key={project.id}>
+                  <div className="concert-project-card__image">
+                    {project.image ? (
+                      <img src={project.image} alt={t('concert.projects.imageAlt', { title: project.title })} />
+                    ) : (
+                      <div className="concert-project-placeholder">
+                        <span>{t('concert.projects.placeholderText')}</span>
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="concert-project-card__content">
+                    <div>
+                      <h3>{project.title}</h3>
+                      <span>{project.location}</span>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ======================================================
+            CTA
+        ====================================================== */}
+        <section className="concert-cta">
+          <div className="concert-cta__image">
+            <img src={Concert3} alt="" className="concert-cta__bg-img" />
+          </div>
+
+          <div className="concert-cta__decoration" />
+
+          <div className="concert-container concert-cta__container">
+            <div className="concert-cta__title">
+              <div className="concert-label">
+                <span>/</span>
+                {t('concert.cta.eyebrow')}
               </div>
               <h2>
-                {t('concert.projects.title')}<span>.</span>
+                {t('concert.cta.title1')} <span>{t('concert.cta.title2')}</span>
               </h2>
             </div>
 
-            <div className="concert-projects__controls">
-              <button type="button" onClick={handlePrevious} aria-label={t('concert.projects.prevAria')}>
-                ←
-              </button>
-              <span>01 / 04</span>
-              <button type="button" onClick={handleNext} aria-label={t('concert.projects.nextAria')}>
-                →
-              </button>
+            <div className="concert-cta__content">
+              <p>{t('concert.cta.description')}</p>
+              <Link to="/contacto" className="concert-cta__button">
+                {t('concert.cta.button')} <span>→</span>
+              </Link>
             </div>
-          </header>
-
-          <div className="concert-projects-grid">
-            {visibleProjects.map((project) => (
-              <article className="concert-project-card" key={project.id}>
-                <div className="concert-project-card__image">
-                  {project.image ? (
-                    <img src={project.image} alt={t('concert.projects.imageAlt', { title: project.title })} />
-                  ) : (
-                    <div className="concert-project-placeholder">
-                      <span>{t('concert.projects.placeholderText')}</span>
-                    </div>
-                  )}
-                </div>
-
-                <div className="concert-project-card__content">
-                  <div>
-                    <h3>{project.title}</h3>
-                    <span>{project.location}</span>
-                  </div>
-                </div>
-              </article>
-            ))}
           </div>
-        </div>
-      </section>
-
-      {/* ======================================================
-          CTA
-      ====================================================== */}
-      <section className="concert-cta">
-        <div className="concert-cta__image">
-          <img src={Concert3} alt="" className="concert-cta__bg-img" />
-        </div>
-
-        <div className="concert-cta__decoration" />
-
-        <div className="concert-container concert-cta__container">
-          <div className="concert-cta__title">
-            <div className="concert-label">
-              <span>/</span>
-              {t('concert.cta.eyebrow')}
-            </div>
-            <h2>
-              {t('concert.cta.title1')} <span>{t('concert.cta.title2')}</span>
-            </h2>
-          </div>
-
-          <div className="concert-cta__content">
-            <p>{t('concert.cta.description')}</p>
-            <Link to="/contacto" className="concert-cta__button">
-              {t('concert.cta.button')} <span>→</span>
-            </Link>
-          </div>
-        </div>
-      </section>
-    </main>
-  );
+        </section>
+      </main>
+    );
 }

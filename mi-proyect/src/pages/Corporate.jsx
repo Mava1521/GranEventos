@@ -19,70 +19,67 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
    Reemplaza las rutas cuando tengas tus fotografías.
    ============================================================ */
 
-const CORPORATE_IMAGES = {
-  hero: CorporativeHero,
-  projects: [
-    ibero,
-    circus,
-    CumbreAmericas,
-    EXMA,
-    BID,
-    Teleton,
-    PosicionesPresidenciales,
-    evento,
-  ],
-  cta: CorporativeHero,
-};
+    const CORPORATE_IMAGES = {
+      hero: CorporativeHero,
+      projects: [
+        ibero,
+        circus,
+        CumbreAmericas,
+        EXMA,
+        BID,
+        Teleton,
+        PosicionesPresidenciales,
+        evento,
+      ],
+      cta: CorporativeHero,
+    };
 
 /* ============================================================
    REUSABLE ICONS
    ============================================================ */
 
-const CorporateIcon = ({ type }) => {
-  const common = {
-    width: 38,
-    height: 38,
-    viewBox: '0 0 24 24',
-    fill: 'none',
-    stroke: 'currentColor',
-    strokeWidth: 1.7,
-    strokeLinecap: 'round',
-    strokeLinejoin: 'round',
-    'aria-hidden': true,
-  };
+    const CorporateIcon = ({ type }) => {
+      const common = {
+        width: 38,
+        height: 38,
+        viewBox: '0 0 24 24',
+        fill: 'none',
+        stroke: 'currentColor',
+        strokeWidth: 1.7,
+        strokeLinecap: 'round',
+        strokeLinejoin: 'round',
+        'aria-hidden': true,
+      };
 
-  const icons = {
-    energy: (
-      <path d="m13 2-9 12h7l-1 8 10-13h-7V2Z" />
-    ),
-    technology: (
-      <>
-        <circle cx="12" cy="12" r="3" />
-        <path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.8 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.8-1l-1.7.7-1.4-2.4 1.4-1.1a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.8-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.8 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1 0 2Z" />
-      </>
-    ),
-    support: (
-      <>
-        <path d="M3 13v-2a9 9 0 0 1 18 0v2" />
-        <rect x="3" y="12" width="4" height="7" rx="2" />
-        <rect x="17" y="12" width="4" height="7" rx="2" />
-        <path d="M17 19a5 5 0 0 1-5 3h-2" />
-      </>
-    ),
-    sustainability: (
-      <>
-        <path d="M20 4C11 3 5 6 5 13a7 7 0 0 0 7 7c7 0 10-9 8-16Z" />
-        <path d="M4 21c3-6 7-9 13-12" />
-      </>
-    ),
-  };
+      const icons = {
+        energy: (
+          <path d="m13 2-9 12h7l-1 8 10-13h-7V2Z" />
+        ),
+        technology: (
+          <>
+            <circle cx="12" cy="12" r="3" />
+            <path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.8 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.8-1l-1.7.7-1.4-2.4 1.4-1.1a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.8-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.8 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1 0 2Z" />
+          </>
+        ),
+        support: (
+          <>
+            <path d="M3 13v-2a9 9 0 0 1 18 0v2" />
+            <rect x="3" y="12" width="4" height="7" rx="2" />
+            <rect x="17" y="12" width="4" height="7" rx="2" />
+            <path d="M17 19a5 5 0 0 1-5 3h-2" />
+          </>
+        ),
+        sustainability: (
+          <>
+            <path d="M20 4C11 3 5 6 5 13a7 7 0 0 0 7 7c7 0 10-9 8-16Z" />
+            <path d="M4 21c3-6 7-9 13-12" />
+          </>
+        ), 
+      };
 
-  return <svg {...common}>{icons[type] || icons.energy}</svg>;
-};
+      return <svg {...common}>{icons[type] || icons.energy}</svg>;
+    };
 
-/* ============================================================
-   PROJECT DATA
-   ============================================================ */
 /* ============================================================
    PROJECT DATA
    ============================================================ */
@@ -99,7 +96,7 @@ const CorporateIcon = ({ type }) => {
         year: '2024',
       },
       {
-        id: 'cumbre',
+        id: 'cumbre', 
         image: CORPORATE_IMAGES.projects[2],
         year: '2024',
       },
@@ -134,43 +131,43 @@ const CorporateIcon = ({ type }) => {
    CORPORATE PAGE
    ============================================================ */
 
-export default function Corporate() {
-  const { t } = useTranslation();
+    export default function Corporate() {
+      const { t } = useTranslation();
 
-  const [activeProject, setActiveProject] = useState(0);
+      const [activeProject, setActiveProject] = useState(0);
 
-  const benefits = [
-    { id: 'energy', icon: 'energy' },
-    { id: 'technology', icon: 'technology' },
-    { id: 'support', icon: 'support' },
-    { id: 'environment', icon: 'sustainability' },
-  ];
+      const benefits = [
+        { id: 'energy', icon: 'energy' },
+        { id: 'technology', icon: 'technology' },
+        { id: 'support', icon: 'support' },
+        { id: 'environment', icon: 'sustainability' },
+      ];
 
-  const clients = [
-    'Deloitte.',
-    'SAMSUNG',
-    'Coca-Cola',
-    'Claro',
-    'Bancolombia',
-    'Google',
-  ];
+      const clients = [
+        'Deloitte.',
+        'SAMSUNG',
+        'Coca-Cola',
+        'Claro',
+        'Bancolombia',
+        'Google',
+      ];
 
-  const visibleProjects = PROJECTS.map(
-    (_, index) => PROJECTS[(index + activeProject) % PROJECTS.length]
-  );
+      const visibleProjects = PROJECTS.map(
+        (_, index) => PROJECTS[(index + activeProject) % PROJECTS.length]
+      );
 
-  const changeProject = (direction) => {
-    setActiveProject(
-      (current) =>
-        (current + direction + PROJECTS.length) % PROJECTS.length
-    );
-  };
+      const changeProject = (direction) => {
+        setActiveProject(
+          (current) =>
+            (current + direction + PROJECTS.length) % PROJECTS.length
+        );
+      };
 
   return (
     <main className="corporate-page">
 
       {/* ======================================================
-1. HERO
+          1. HERO
       ====================================================== */}
 
       <section className="corporate-hero">
@@ -300,7 +297,6 @@ export default function Corporate() {
             </div>
           </div>
 
-
           <div className="corporate-projects__grid">
 
             {visibleProjects.map((project) => (
@@ -331,18 +327,12 @@ export default function Corporate() {
                   <p>
                     {t(`corporate.projects.items.${project.id}.client`)}
                   </p>
-
                 </div>
-
               </article>
             ))}
-
           </div>
-
         </div>
-
       </section>
-
 
       {/* ======================================================
           04. CLIENTS
@@ -366,13 +356,9 @@ export default function Corporate() {
                 <span>{client}</span>
               </div>
             ))}
-
           </div>
-
         </div>
-
       </section>
-
 
       {/* ======================================================
           05. CALL TO ACTION
