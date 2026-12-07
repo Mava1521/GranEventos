@@ -245,14 +245,14 @@ function ProjectCard({
    STAT
    ========================================================= */
 
-function Stat({ number, text }) {
-  return (
-    <div className="project-stat">
+    function Stat({ number, text }) {
+      return (
+        <div className="project-stat">
 
-      <strong>{number}</strong>
+          <strong>{number}</strong>
 
-      <span>{text}</span>
+          <span>{text}</span>
 
-    </div>
-  );
-}
+        </div>
+      );
+    }

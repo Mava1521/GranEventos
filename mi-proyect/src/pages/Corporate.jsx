@@ -165,11 +165,9 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
 
   return (
     <main className="corporate-page">
-
       {/* ======================================================
           1. HERO
       ====================================================== */}
-
       <section className="corporate-hero">
 
         <div className="corporate-hero__image">
@@ -225,11 +223,8 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
       {/* ======================================================
           02. WHY CHOOSE US
       ====================================================== */}
-
       <section className="corporate-benefits">
-
         <div className="corporate-container corporate-benefits__layout">
-
           <div className="corporate-benefits__intro">
 
             <span className="corporate-eyebrow">
@@ -264,11 +259,8 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
 
               </article>
             ))}
-
           </div>
-
         </div>
-
       </section>
 
 
@@ -277,11 +269,8 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
       ====================================================== */}
 
       <section className="corporate-projects">
-
         <div className="corporate-container">
-
           <div className="corporate-projects__heading">
-
             <div>
               <span className="corporate-eyebrow">
                 {t('corporate.projects.eyebrow')}
@@ -339,9 +328,7 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
       ====================================================== */}
 
       <section className="corporate-clients">
-
         <div className="corporate-container">
-
           <span className="corporate-eyebrow">
             {t('corporate.clients.eyebrow')}
           </span>
@@ -365,7 +352,6 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
       ====================================================== */}
 
       <section className="corporate-cta">
-
         <div className="corporate-cta__image">
           <img
             src={CORPORATE_IMAGES.cta}
@@ -393,11 +379,8 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
             {t('corporate.cta.button')}
             <span aria-hidden="true">→</span>
           </Link>
-
         </div>
-
       </section>
-
     </main>
   );
 }

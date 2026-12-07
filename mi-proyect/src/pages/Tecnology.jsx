@@ -86,7 +86,6 @@ const Tecnology = () => {
         </aside>
       </section>
 
-
       {/* 02. NUESTRA VISIÓN */}
       <section className="technology-vision">
 
@@ -124,7 +123,6 @@ const Tecnology = () => {
 
         </div>
       </section>
-
 
       {/* 03. INNOVACIÓN ENERGÉTICA */}
       <section className="technology-innovation">
@@ -165,7 +163,6 @@ const Tecnology = () => {
         </div>
       </section>
 
-
       {/* 04. PROCESO DE SOSTENIBILIDAD */}
       <section className="technology-process">
 
@@ -201,9 +198,7 @@ const Tecnology = () => {
 
               </React.Fragment>
             ))}
-
           </div>
-
         </div>
       </section>
 
@@ -217,9 +212,7 @@ const Tecnology = () => {
       >
 
         <div className="technology-container technology-closing__inner">
-
           <div className="technology-closing__content">
-
             <h2>
               {t("zeroEnergy.closing.title")}
             </h2>
@@ -235,7 +228,6 @@ const Tecnology = () => {
               {t("zeroEnergy.closing.button")}
               <ArrowRight size={14} aria-hidden="true" />
             </Link>
-
           </div>
         </div>
       </section>

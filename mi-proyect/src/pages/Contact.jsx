@@ -73,7 +73,6 @@ export default function Contact() {
 
   return (
     <main className="contact-page">
-
       {/* =========================================
           HERO INMERSIVO A PANTALLA COMPLETA
       ========================================== */}
@@ -124,7 +123,6 @@ export default function Contact() {
           CONTACT MAIN
       ========================================= */}
         <section className="contact-main">
-
           {/* 1. FORMULARIO */}
           <div id="cuentanos-tu-proyecto" className="contact-form-column">
             <div className="contact-kicker dark">
@@ -330,13 +328,9 @@ export default function Contact() {
                   <path d="M28 3l7 7-7 7" />
                 </svg>
               </Link>
-
             </div>
-
           </section>
-
         </section>
-
 
       {/* =========================================
           LOCATION

@@ -204,7 +204,6 @@ export default function Jobs() {
                   </button>
 
                 </article>
-
               ))
             ) : (
 
@@ -386,13 +385,9 @@ export default function Jobs() {
               {t("jobs.form.submit")}
               <span aria-hidden="true">→</span>
             </button>
-
           </form>
-
         </div>
-
       </section>
-
     </main>
   );
 }

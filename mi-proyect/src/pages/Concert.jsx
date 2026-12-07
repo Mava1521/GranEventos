@@ -18,6 +18,22 @@ import Coldplay from '../assets/coldplay.jpg';
 import KarolG from '../assets/karolg.jpg';
 import Shakira from '../assets/shakira.avif';
 import BTS from '../assets/BTS.jpg';
+import ImagineDragon from '../assets/imagine.jpg';
+import BadBunny from '../assets/badbunny.webp';
+import Maluma from '../assets/maluma.webp';
+import Aerosmith from '../assets/aerosmith.jpg';
+import RomeoSantos from '../assets/romeo.webp';
+import DavidGuetta from '../assets/david.jpg';
+import PrinceRoyce from '../assets/prince.webp';
+import DuaLipa from '../assets/dua.webp';
+import Maroon5 from '../assets/marron.png';
+import StrayKids from '../assets/stray.avif';
+import JBalvin from '../assets/jbalvin.webp';
+import RyanCastro from '../assets/ryan.avif';
+import Metallica from '../assets/metallica.avif';
+import Gorillaz from '../assets/gorillaz.jpeg';
+import GunsNRoses from '../assets/guns.webp';
+import GreenDay from '../assets/green.jpg';
 
 /*
  * ============================================================
@@ -37,25 +53,25 @@ const projects = [
   {
     id: 1,
     title: 'BRUNO MARS',
-    location: 'Bogotá, 2024',
+    location: 'Bogotá, 2017',
     image: BrunoMars,
   },
   {
     id: 2,
     title: 'MADONNA',
-    location: 'Bogotá, 2023',
+    location: 'Medellín, 2012',
     image: Madonna,
   },
   {
     id: 3,
     title: 'BEYONCE',
-    location: 'Bogotá, 2022',
+    location: 'Medellín, 2013',
     image: Beyonce,
   },
   {
     id: 4,
-    title: 'THE WEEKEND',
-    location: 'Bogotá, 2021',
+    title: 'THE WEEKND',
+    location: 'Bogotá, 2023',
     image: TheWeekend,
   },
   {
@@ -83,40 +99,100 @@ const projects = [
     image: BTS,
   },{
     id: 9 ,
-    title:'BTS',
+    title:'IMAGINE DRAGONS',
     location: 'Bogotá, 2026',
-    image:BTS,
+    image: ImagineDragon,
   },
   {
     id: 10,
-    title: '',
+    title: 'BAD BUNNY',
     location: '',
-    image: Shakira,
+    image: BadBunny,
   },
   {
     id: 11,
-    title: '',
+    title: 'MALUMA',
     location: '',
-    image : KarolG,
+    image : Maluma,
   },
   {
     id: 12,
-    title: '',
+    title: 'AEROSMITH',
     location: '',
-    image: KarolG,
+    image: Aerosmith,
   },
   {
     id: 13,
-    title: '',
+    title: 'ROMEO SANTOS',
     location: '',
-    image: KarolG,
+    image: RomeoSantos,
   },
   {
     id: 14,
-    title: '',
+    title: 'DAVID GUETTA',
     location: '',
-    image: KarolG,
+    image: DavidGuetta,
   },
+  {
+    id: 15,
+    title: 'PRINCE ROYCE',
+    location: '',
+    image: PrinceRoyce,
+  },
+  {
+    id: 16,
+    title: 'DUA LIPA',
+    location: '',
+    image: DuaLipa,
+  },
+  {
+    id: 17,
+    title: 'MAROON 5',
+    location: '',
+    image: Maroon5,
+  },
+  {
+    id: 18,
+    title: 'STRAY KIDS',
+    location:'',
+    image: StrayKids,
+  },
+  {
+    id: 19,
+    title:'J BALVIN',
+    location: '',
+    image: JBalvin,
+  },
+  {
+    id: 20,
+    title: 'RYAN CASTRO',
+    location: '',
+    image: RyanCastro,
+  },
+  {
+    id: 21,
+    title: 'METALLICA',
+    location: '',
+    image: Metallica,
+  },
+  {
+    id: 22,
+    title: 'GORILLAZ',
+    location: '',
+    image: Gorillaz,
+  },
+  {
+    id: 23,
+    title: 'GUNS N ROSES',
+    location: '',
+    image: GunsNRoses,
+  },
+  {
+    id: 24,
+    title: 'GREEN DAY',
+    location: '',
+    image: GreenDay,
+  }
 ];
 
 /*
