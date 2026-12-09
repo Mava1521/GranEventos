@@ -85,23 +85,13 @@ export default function Footer() {
             </a>
 
             <a
-              href="#facebook"
+              href="https://www.facebook.com/share/18mPYAQ6o5/"
               aria-label="Facebook"
               className="footer-social-link"
               target="_blank"
               rel="noopener noreferrer"
             >
               <img src={facebook} alt="Facebook" width={18} height={18} />
-            </a>
-
-            <a
-              href="#linkedin"
-              aria-label="LinkedIn"
-              className="footer-social-link"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img src={linkedin} alt="LinkedIn" width={16} height={16} />
             </a>
           </div>
         </div>
