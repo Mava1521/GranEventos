@@ -6,7 +6,7 @@ import '../styles/Services.css';
 import ServiceHero from '../assets/foto7.png';
 import plantas from '../assets/Plantas.jpg';
 import diseño from '../assets/Diseno.jpg';
-import transformadores from '../assets/Transformadores.jpg';
+import transformadores from '../assets/foto6.png';
 import ventas from '../assets/Ventas.jpg';
 import ServiceSeccion3 from '../assets/ServicesSeccion3.jpg';
 

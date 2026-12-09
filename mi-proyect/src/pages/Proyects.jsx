@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import '../styles/Projects.css';
 
 import festivalImg from '../assets/Festival.png';
-import conciertosImg from '../assets/Concert.png';
+import conciertosImg from '../assets/foto8.png';
 import corporativosImg from '../assets/Conferens.png';
 import teamImg from '../assets/FooterProyect.jpg';
 import HeroProyect from '../assets/HeroProyect.jpg';

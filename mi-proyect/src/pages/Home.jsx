@@ -8,7 +8,7 @@ import GranEventosVideo from '../assets/graneventos(2).mov';
 import Sesion2Home from '../assets/Sesion2Home2.jpg';
 import Energia from '../assets/Sesion2Energia.jpg';
 import Tecnologia from '../assets/Nature.png';
-import Experiencias from '../assets/Experience.png';
+import Experiencias from '../assets/foto9.png';
 
 export default function Home() {
   const { t } = useTranslation();

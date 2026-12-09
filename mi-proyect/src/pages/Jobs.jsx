@@ -248,16 +248,6 @@ export default function Jobs() {
               {t("jobs.general.highlight")}
             </p>
 
-            <button
-              className="jobs-button jobs-button-dark"
-              onClick={() => {
-                document.getElementById("jobs-form-name")?.focus();
-              }}
-            >
-              {t("jobs.general.cta")}
-              <span aria-hidden="true">→</span>
-            </button>
-
           </div>
 
           <form
