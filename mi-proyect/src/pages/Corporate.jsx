@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import '../styles/Corporate.css';
+import { LogoLoop } from '../components/LogoLoop';
 import CorporativeHero from '../assets/CorporativeHero.jpg';
 import ibero from '../assets/ibero.avif';
 import circus from '../assets/Circus.jpeg';
@@ -12,11 +13,28 @@ import EXMA from '../assets/exma.webp';
 import BID from '../assets/BID.jpg';
 import Teleton from '../assets/teleton.jpg';
 import PosicionesPresidenciales from '../assets/posiones.jpg';
+import Ocesa from '../assets/ocesa.webp';
+import DeportivoPereira from '../assets/pereira.png';
+import FestivalEstereoPicnic from '../assets/estereo.jpg';
+import Paramo from '../assets/paramo.svg';
+import Bizarro from '../assets/bizarro.png';
+import Andres from '../assets/andres.png';
+import Semana from '../assets/semana.webp';
+import CMN from '../assets/CMN.jpg';
+import FestivalCordillera from '../assets/LogoCordillera.png';
+import Conmebol from '../assets/conmebol.webp';
+import CorferiasBogota from '../assets/corferias.svg';
+import Interrapidisimo from '../assets/interrapidisimo.png';
+import Move from '../assets/move.png';
+import BreakfastLive from '../assets/breakfastlive.jpg';
+import FestivalIberoamericano from '../assets/iberoamericano.webp';
+import DiomarGarciaEventos from '../assets/diomar.png';
+import Idartes from '../assets/idartes.png';
+import LogoEXMA from '../assets/LogoEXMA.jpg';
 
 
 /* ============================================================
    IMAGES
-   Reemplaza las rutas cuando tengas tus fotografías.
    ============================================================ */
 
     const CORPORATE_IMAGES = {
@@ -33,6 +51,31 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
       ],
       cta: CorporativeHero,
     };
+
+/* ============================================================
+   LOGOTIPO
+   ============================================================ */
+
+    const CLIENT_LOGOS = [
+      {id: 'client-01', name:'Marca 1', src:Ocesa, href:'https://www.ocesa.co/'},
+      {id: 'client-02', name:'Marca 2', src: DeportivoPereira , href:''},
+      {id: 'client-03', name:'Marca 3', src:FestivalEstereoPicnic, href:''},
+      {id: 'client-04', name:'Marca 4', src: Paramo, href:'https://www.paramopresenta.com/'},
+      {id: 'client-05', name:'Marca 5', src: Bizarro, href:'https://bizarro.cl/'},
+      {id: 'client-06', name:'Marca 6', src: Andres, href:'https://www.andrescarnederes.com/'},
+      {id: 'client-07', name:'Marca 7', src: Semana, href:'https://www.semana.com/'},
+      {id: 'client-08', name:'Marca 8', src: CMN, href:'https://cmnevents.com/'},
+      {id: 'client-09', name:'Marca 9', src:FestivalCordillera, href:'https://www.cordillerafestival.com/'},
+      {id: 'client-10', name:'Marca 10', src: Conmebol, href:'https://www.conmebol.com/'},
+      {id: 'client-11', name:'Marca 11', src: CorferiasBogota, href:'https://www.corferias.com/'},
+      {id: 'client-12', name:'Marca 12', src: Interrapidisimo, href:'https://interrapidisimo.com/'},
+      {id: 'client-13', name:'Marca 13', src: Move, href:'https://moveconcerts.com/es/inicio/'},
+      {id: 'client-14', name:'Marca 14', src: BreakfastLive, href:'https://breakfastlive.com/en'},
+      {id: 'client-15', name:'Marca 15', src:FestivalIberoamericano, href:'https://www.instagram.com/fitbogota/'},
+      {id: 'client-16', name:'Marca 16', src:DiomarGarciaEventos, href:'https://diomargarciaeventos.com/'},
+      {id: 'client-17', name:'Marca 17', src:Idartes, href:'https://www.idartes.gov.co/es'},
+      {id: 'client-18', name:'EXMA', src:LogoEXMA, href:'https://exma.com.co/'},
+    ];
 
 /* ============================================================
    REUSABLE ICONS
@@ -144,12 +187,12 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
       ];
 
       const clients = [
-        'Deloitte.',
-        'SAMSUNG',
-        'Coca-Cola',
-        'Claro',
-        'Bancolombia',
-        'Google',
+        { id: 'deloitte', name: 'Deloitte.', variant: 'deloitte' },
+        { id: 'samsung', name: 'SAMSUNG', variant: 'samsung' },
+        { id: 'cocacola', name: 'Coca-Cola', variant: 'cocacola' },
+        { id: 'claro', name: 'Claro', variant: 'claro' },
+        { id: 'bancolombia', name: 'Bancolombia', variant: 'bancolombia' },
+        { id: 'google', name: 'Google', variant: 'google' },
       ];
 
       const visibleProjects = PROJECTS.map(
@@ -327,22 +370,31 @@ import PosicionesPresidenciales from '../assets/posiones.jpg';
           04. CLIENTS
       ====================================================== */}
 
-      <section className="corporate-clients">
-        <div className="corporate-container">
-          <span className="corporate-eyebrow">
+      <section className="corporate-clients" aria-labelledby="corporate-clients-title">
+        <div clasName="corporate-container">
+          <span id="corporate-clients-title" className="corporate-eyebrow">
             {t('corporate.clients.eyebrow')}
           </span>
 
-          <div className="corporate-clients__grid">
-
-            {clients.map((client) => (
-              <div
-                className="corporate-client"
-                key={client}
-              >
-                <span>{client}</span>
-              </div>
-            ))}
+          <div className="corporate-clients_loop-wrapper">
+            <LogoLoop
+              logos={CLIENT_LOGOS.map((client) => ({
+                src:client.src,
+                alt:client.name,
+                title:client.href || undefined,
+              }))}
+              speed={90}
+              direction="left"
+              logoHeight={62}
+              gap={0}
+              hoverSpeed={0}
+              scaleOnHover
+              fadeOut
+              fadeOutWidht={0.1}
+              graggable
+              ariaLabel={t('corporate.clients.eyebrow')}
+              className= "corporate-clients__loop"
+            />
           </div>
         </div>
       </section>
