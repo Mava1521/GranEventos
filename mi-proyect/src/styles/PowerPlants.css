@@ -1,0 +1,618 @@
+.power-plants{
+    --power-dark: #070707;
+    --power-white: #ffffff;
+    --power-light: #eef0f2;
+    --power-text: #111111;
+    --power-muted: #555555;
+    --power-yellow: #fdd000;
+    -power-green: #9dc425;
+    --power-radius: 18px;
+    --power-radius-card: 15px;
+    --power-container: 1400px;
+    width: 100%;
+    overflow: hidden;
+    color: var(--power-text);
+    background: var(--power-white);
+    font-family: var(--font-body, "Inter", sans-serif);
+}
+
+
+/*=============================================================
+  HERO
+  ============================================================*/
+  .power-hero{
+    position:relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 315px;
+    padding: 40px clamp(24px, 4.5vw, 75px);
+    overflow:hidden; 
+
+    background:
+     linear-gradient(
+      90deg,
+      rgda(7,7,7, 0.94) 0%,
+      rgda(7,7,7, 0.78) 36%,
+      rgda(7,7,7, 0.22) 75%
+      rgda(7,7,7, 0.08) 100%
+    ),
+    linear-gradient(120deg, #18252b, #465b54 55%, #11191b);
+
+    background-position: center;
+    background-size:cover;
+    padding: 120px 5px 100px ;
+  }
+
+  .power-hero__background{
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    object-position: center 55%;
+  }
+
+  .power-hero__overlay{
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgda(7,7,7,0.92) 0%,
+      rgda(7,7,7,0.75) 38%,
+      rgda(7,7,7, 0.20) 75%,
+      rgda(7,7,7,0.05) 100%
+    );
+  }
+
+  .power-hero__content{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: var(--power-container);
+    margin: 0 auto;
+  }
+
+  .power-hero__eyebrow{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom:14px;
+    color: var(--power-white);
+    font-family: var(--font-condensed, "Oswald", sans-serif);
+    font-size:14px;
+    font-weight: 600;
+    letter-spacing:1px;
+  }
+
+  .power-hero__accent{
+    width:4px;
+    height:15px;
+    background: var(--power-yellow);
+    transform: skew(-20deg);
+  }
+
+  .power-hero h1{
+    max-width:600px;
+    margin:0;
+    color: var(--power-white);
+    font-family: var(--font-condensed, "Oswald", sans-serif);
+    font-size: clamp(30px, 3.6vw, 46px);
+    font-weight: 700;
+    line-height: 1.02;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+  }
+
+  .power-hero h1 span{
+    color: var(--power-yellow);
+  }
+
+  .power-hero__description{
+    max-width: 480px;
+    margin: 15px 0 19px;
+    color: var(--power-white);
+    font-size:14px;
+    line-height: 1.5;
+  }
+
+  .power-button{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap:17px;
+    min-height:43px;
+    padding:11px 22px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: var(--power-yellow);
+    color: var(--power-dark);
+    font-size: 13px;
+    font-weight:700;
+    text-decoration: none;
+    transition:
+     background 0.25s ease,
+     transform 0.25s ease,
+     box-shadow 0.25s ease;
+  }
+
+  .power-button span{
+    font-size:20px;
+    line-height: 1;
+  }
+
+  .power-button:hover{
+    background: #ffe15c;
+    transform: translateY(-2px);
+    box-shadow:0 5px 15px rgda(0,0,0,0.15);
+  }
+
+  .power-button:focus-visible,
+  .power-text-link:focus-visible,
+  -power-sustainability__button:focus-visible{
+    outline: 3px solid var(--power-green);
+    outline-offset: 4px;
+  }
+
+  .power-hero__decoration{
+    position:absolute;
+    top:0;
+    right:-5px;
+    width: 120px;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .power-hero__decoration span{
+    position: absolute;
+    top: -15%;
+    right:28px;
+    width: 35px;
+    height: 130%;
+    background: var(--power-green);
+    opacity: 0.9;
+    transform: skew(-25deg);
+  }
+
+  .power-hero__decoration span:nth-child(2){
+    right:-20px;
+    background: var(--power-yellow);
+    opacity: 0.95;
+  }
+
+  /*=====================================================
+    2.SECCIÓN DE PLANTAS DE ENERGÍA
+    ===================================================*/
+
+    .power-solutions{
+      display: grid;
+      grid-template-columns: minmax(240px, 0.95fr) 2fr;
+      align-items: center;
+      gap:35px;
+      width: 100%;
+      max-width: var(--power-container);
+      margin:0 auto;
+      padding: 30px clamp(24px, 4.2vw, 65px) 20px;
+    }
+
+    .power-solutions__intro h2{
+      margin: 0 0 12px;
+      color: var(--power-text);
+      font-family: var(--font-body, "Inter", sans-serif);
+      font-size: clamp(24px, 2.3vw, 29px);
+      font-weight:750;
+      line-height: 1.12;
+      letter-spacing: -0.8px; 
+    }
+
+    .power-solutions__intro h2 span{
+      color: var(--power-green);
+    }
+
+    .power-solutions__intro p{
+      max-width: 390px;
+      margin: 0 0 9px;
+      color: var(--power-muted);
+      font-size: 13px;
+      line-height:1.5;
+    }
+
+    .power-text-link{
+      display: inline-flex;
+      align-items: center;
+      gap:10px;
+      color: #638b0c;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: gap 0.2s ease;
+    }
+
+    .power-text-link:hover{
+      gap:16px;
+    }
+
+    .power-text-link span{
+      font-size:19px;
+    }
+
+  /*===============================================================
+    3. TRAJETAS DE TECNOLOGÍAS
+    =============================================================*/
+    .power-solutions__grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap:12px;
+    }
+
+    .power-solution-card{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 118px;
+      padding:15px 10px;
+      border: 1px solid #e1e5e0;
+      border-top: 2px solid rgda(157,196,37,0.65);
+      border-radius: var(--power-white);
+      box-shadow: 0 3px 12px rgda(0,0,0,0.045);
+      text-align: center;
+      transition:
+       transform 0.25s ease,
+       box-shadow 0.25s ease,
+       border-color 0.25s ease;
+    }
+
+    .power-solution-card:hover{
+      transform: translateY(-5px);
+      border-color: var(--power-green);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.09);
+    }
+
+    .power-solution-card__icon{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height:42px;
+      margin-bottom: 8px;
+      color: var(--power-green);
+    }
+
+    .energy-icon{
+      width: 33px;
+      height:33px;
+    }
+
+    .energy-icon--diesel {
+      color:#e4b900;
+      fill: rgda(253,208,0,0.12);
+    }
+
+    .energy-icon--solar{
+      color: #d8aa00;
+    }
+
+    .energy-icon--battery{
+      color: #527d3a;
+    }
+
+    .energy-icon--battery{
+      color: #527d3a;
+    }
+
+    .energy-icon--hybrid{
+      color:#82a918;
+    }
+
+    .power-solution-card h3{
+      margin: 0;
+      color: #252525;
+      font-family: var(--font-body, "Inter", sans-serif);
+      font-size: 13px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+
+
+    /*=============================================================
+      4. BANNER DE SOSTENIBILIDAD
+      ===========================================================*/
+
+      .power-sustainability{
+        position: relative;
+        display:grid;
+        grid-template-columns: 1fr 1fr 55px;
+        align-items: center;
+        gap: 24px;
+        width: calc(100% - clamp(48px,8.4vw,130px));
+        max-width: 1270px;
+        min-height:115px;
+        margin: 0 auto 20px;
+        overflow: hidden;
+        border-radius: var(--power-radius);
+        background: linear-gradient(
+          110deg,
+          #eef0f2 0%,
+          #f5f6f5 60%,
+          #e8eddf 100%
+        );
+      }
+
+      .power-sustainabily_image {
+        width: 100%;
+        height: 115px;
+        overflow: hidden;
+      }
+
+      .power-sustainability_image img{
+        display: block;
+        width: 100%;
+        height:100%;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .power-image-placeholder{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          135deg,
+          rgda(7,7,7,0.12),
+          rgda(7,7,70.03)
+        ),
+        linear-gradient(120deg, #527c8b, #b2c9b4);
+        color:white;
+        font-size: 12px;
+        font-weight:600;
+        text-align: center;
+      }
+
+      .power-sustainability__content{
+        padding: 13px 0;
+      }
+
+      .power-sustainability__eyebrow{
+        display:flex;
+        align-items:center;
+        gap:8px;
+        margin-bottom: 5px;
+        color: #638b0c;
+        font-size:14px;
+        font-weight:750;
+      }
+
+      .power-susteinability__eyebrow span{
+        color: var(--power-green);
+        font-size:23px;
+        font-weight:800;
+      }
+
+      .power-sustainability__content h2{
+        margin: 0 0 5px;
+        color: var(--power-text);
+        font-size: clamp(16px, 1.7vw,21px);
+        font-weight:750;
+        line-height:1.25;
+        letter-spacing: -0.5px;
+      }
+
+      .power-sustainability_-content p{
+        max-width: 500px;
+        marrgin: 0;
+        color: var(--power-muted);
+        font-size: 12px;
+        line-height:1.45;
+      }
+
+      .power-sustainability__button{
+        display:flex;
+        align-items: center;
+        justify-content: center;
+        width:42px;
+        height:42px;
+        margin-right:15px;
+        border-radius:50%;
+        background: linear-gradient(
+          135deg,
+          var(--power-yellow),
+          var(--power-green)
+        );
+        color:var(--power-dark);
+        text-decoration: none;
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .power-sustainability__button span{
+        font-size: 35px;
+        line-height: 1;
+      }
+
+      .power-sustainability__button:hover{
+        transform: translateX(4px);
+        box-shadow: 0 4px 12px rgda(157, 196, 37, 0.3);
+      }
+
+      /*============================================================
+        5.RESPONSIVE - TABLETS
+        ==========================================================*/
+
+        @media (max-width: 900px){
+          .power-hero{
+            min-height:330px;
+          }
+
+          .power-solutions{
+            grid-template-columns: 1fr;
+            gap: 22px;
+            padding-top:35px;
+            padding-bottom:25px;
+          }
+
+          .power-solutions_intro p{
+            max-width: 600px;
+          }
+
+          .power-solutions__grid {
+            gap:14px;
+          }
+
+          .power-sustainability{
+            grid-template-columns: 0.9fr 1.1fr 45px;
+            gap:15px;
+            min-height:125px;
+          }
+
+          .power-sustainability__image{
+            height:125px;
+          }
+
+          .power-sustainability__content h2{
+            font-size: 17px;
+          }
+
+          .power-sustainability__content p{
+            font-size: 11px;
+          }
+        }
+
+  /*======================================================
+    6.    RESPONSIVE - MÓVILES
+    ====================================================*/
+    @media (max-width: 600px){
+      .power-hero{
+        min-height:400px;
+        align-items: flex-end;
+        padding: 45px 22px 38px;
+        background-position: 65% center;
+      }
+
+      .power-hero__overlay{
+        background: linear-gradient(
+          0deg,
+          rgda(7,7,7,0.95) 0%,
+          rgda(7,7,7,0.78) 55%,
+          rgda(7,7,7,0.22) 100%
+        );
+      }
+
+      .power-hero__overlay{
+        background: linear-gradient(
+          0deg,
+          rgda(7,7,7, 0.95) 0%,
+          rgda(7,7,7,0.78) 55%,
+          rgda(7,7,7,0.22) 100%
+        );
+      }
+
+      .power-hero__eyebrow{
+        font-size:12px;
+      }
+
+      .power-hero h1{
+        max-width:100%;
+        font-size: clamp(28px, 8vw, 39px);
+      }
+
+      .power-hero__description{
+        max-width:350px;
+        font-size:13px;
+      }
+
+      .power-hero__decoration{
+        width:55px;
+        opacity:0.8;
+      }
+
+      .power-hero__decoration span{
+        right:15px; 
+        width: 18px;
+      }
+
+      .power-hero_-decoration span:nth-child(2){
+        right:-12px;
+      }
+
+      .power-solutions{
+        padding: 32px 20px 24px;
+        gap:23px;
+      }
+
+      .power-solutions__intro h2{
+        font-size:26px;
+      }
+
+      .power-solutions__intro p{
+        font-size:13px;
+      }
+
+      .power-solution_grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .power-solution-card {
+        min-height: 125px;
+        padding: 15px 8px;
+      }
+
+      .power-solution-card h3{
+        font-size: 12px;
+      }
+
+      .power-sustainability{
+        grid-template-columns: 1fr;
+        gap: 0;
+        width: calc(100% - 40px);
+        margin-bottom: 25px;
+        border-radius: 14px;
+      }
+
+      .power-sustainability__image{
+        height: 180px;
+      }
+
+      .power-sustainability__content{
+        padding: 18px 18px 5px;
+      }
+
+      .power-sustainability__content h2{
+        font-size:19px;
+      }
+
+      .power-sustainability__content p{
+        font-size:12px;
+      }
+
+      .power-sustainability__button{
+        width: 40px;
+        height: 40px;
+        margin: 12px 18px 17px auto;
+      }
+
+      .desktop-break{
+        display: none;
+      }
+    }
+
+    /*=============================================================================
+      7.ACCESIBILIDAD -MOVIMIENTO REDUCIDO
+      ===========================================================================*/
+      @media (prefers-reduced-motion: reduce){
+        .power-plants*,
+        .power-plants*::before,
+        .power-plants *::after{
+          scroll-behavior: auto !important;
+          animation-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+        }
+      }
