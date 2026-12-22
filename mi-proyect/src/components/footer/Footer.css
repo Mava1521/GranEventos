@@ -195,8 +195,9 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: flex-end;
+  align-items: center;
   padding-left: 20px;
+  text-align: center;
 }
 
 .footer-social-title {
@@ -205,14 +206,15 @@
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 2px;
-  text-align: right;
+  text-align: center;
 }
 
 .footer-social-links {
   display: flex;
   align-items: center;
+  justify-content: center;
+  justify-items : center;
   gap: 16px;
-  justify-content: flex-end;
 }
 
 .footer-social-link {
