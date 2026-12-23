@@ -1,398 +1,1194 @@
+
+/* ============================================================
+   GRAN EVENTOS - SALE GENERATORS
+   Venta de generadores
+   React + CSS | Responsive | UX/UI
+   ============================================================ */
+
 .sale-page {
-    --sale-black: #101114;
-    --sale-dark: #171b1c;
-    --sale-yelow: #ffcf00;
-    --sale-green: #9dc425;
-    --sale-white: #ffffff;
-    --sale-light: #eef0f2;
-    --sale-gray: #b9c0c1;
-    --sale-text: #17191a;
-    --sale-radius: 12px;
-    --sale-container: 1400px;
-    width: 100%;
-    overflow: hidden;
-    background: var(--sale-white);
-    color: var(--sale-text);
-    font-family: var(--font-body, "Inter", sans-serif);
+  --sale-black: #101114;
+  --sale-dark: #171b1c;
+  --sale-dark-soft: #202728;
+  --sale-yellow: #ffcf00;
+  --sale-green: #9dc425;
+  --sale-white: #ffffff;
+  --sale-light: #eef0f2;
+  --sale-gray: #b9c0c1;
+  --sale-text: #17191a;
+
+  --sale-radius: 12px;
+  --sale-container: 1400px;
+
+  width: 100%;
+  overflow: hidden;
+
+  background: var(--sale-white);
+  color: var(--sale-text);
+
+  font-family: var(--font-body, "Inter", sans-serif);
 }
 
-.sale-page*,
+.sale-page *,
 .sale-page *::before,
-.sale-page *::after{
-    box-sizing: border-box;
+.sale-page *::after {
+  box-sizing: border-box;
 }
 
-.sale-page a{
-    -webkit-tap-highlight-color: transparent;
+.sale-page a {
+  -webkit-tap-highlight-color: transparent;
 }
 
-.sale-page img{
-    max-width: 100%;
+.sale-page img {
+  max-width: 100%;
 }
 
-/* ===================================================================================
+
+/* ============================================================
    ELEMENTOS GENERALES
-====================================================================================*/
+   ============================================================ */
 
-.sale-section-label{
-    display: block;
-    margin-bottom : 5px;
-    color: var(--sale-yellow);
-    font-family: var(--font-condensed, "Oswald", sans-serif);
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.5px;
+.sale-section-label {
+  display: block;
+  margin-bottom: 5px;
+
+  color: var(--sale-yellow);
+
+  font-family: var(--font-condensed, "Oswald", sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
 }
 
-.sale-button{
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 13px;
-    min-height: 37px;
-    padding: 9px 16px;
-    border: 0;
-    border-radius: 6px;
-    background: var(--sale-yellow);
-    color: #111111;
-    font-size: 11px;
-    font-weight: 750;
-    text-decoration: none;
-    transition:
-     background 0.25s ease,
-     transform 0.25s ease,
+.sale-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+
+  min-height: 37px;
+  padding: 9px 16px;
+
+  border: 0;
+  border-radius: 6px;
+
+  background: var(--sale-yellow);
+  color: #111111;
+
+  font-size: 11px;
+  font-weight: 750;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
 }
 
-.sale-button span{
-    font-size: 18px;
-    line-height: 1;
+.sale-button span {
+  font-size: 18px;
+  line-height: 1;
 }
 
-.sale-button:hover{
-    background: #ffe15a;
-    transform: translateY(-2px);
+.sale-button:hover {
+  background: #ffe15a;
+  transform: translateY(-2px);
 }
 
 .sale-button:focus-visible,
 .sale-carousel__arrow:focus-visible,
 .sale-projects__link:focus-visible {
-    outline: 3px solid var(--sale-green);
-    outline-offset: 4px;
+  outline: 3px solid var(--sale-green);
+  outline-offset: 4px;
 }
 
-/*=============================================================================
-  IMÁGENES Y PLACEHOLDERS
-  ===========================================================================*/
-  .sale-image{
-    position: relative;
-    min-width: 0;
-    overflow: hidden;
-  }
 
-  .sale-image img{
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-  }
+/* ============================================================
+   IMÁGENES Y PLACEHOLDERS
+   ============================================================ */
 
-  .sale-image__placeholder{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 100%;
-    min-height: inherit;
-    padding: 12px;
-    background: linear-gradient(
-        135deg,
-        #52666a,
-        #283638 60%,
-        #849a65
+.sale-image {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.sale-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.sale-image__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+
+  padding: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #52666a,
+      #283638 60%,
+      #849a65
     );
-    color: rgba (255,255,255,0.8);
-    font-size: 11px;
-    font-weight: 600;
-    text-align: center;
+
+  color: rgba(255, 255, 255, 0.8);
+
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+}
+
+
+/* ============================================================
+   1. HERO
+   ============================================================ */
+
+.sale-hero {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 420px;
+  padding: 55px clamp(25px, 5vw, 75px);
+
+  overflow: hidden;
+
+  background: #20292c;
+}
+
+.sale-hero__image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+}
+
+.sale-hero__image .sale-image__placeholder {
+  background:
+    linear-gradient(90deg, #11191d, #52636a 60%, #283333);
+}
+
+.sale-hero__overlay {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(7, 7, 7, 0.93) 0%,
+    rgba(7, 7, 7, 0.78) 35%,
+    rgba(7, 7, 7, 0.26) 70%,
+    rgba(7, 7, 7, 0.08) 100%
+  );
+}
+
+.sale-hero__content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: var(--sale-container);
+  margin: 0 auto;
+}
+
+.sale-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 12px;
+
+  color: var(--sale-white);
+
+  font-family: var(--font-condensed, "Oswald", sans-serif);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.sale-eyebrow__line {
+  width: 4px;
+  height: 15px;
+
+  background: var(--sale-yellow);
+  transform: skew(-20deg);
+}
+
+.sale-hero h1 {
+  margin: 0;
+
+  color: var(--sale-white);
+
+  font-family: var(--font-condensed, "Oswald", sans-serif);
+  font-size: clamp(40px, 5vw, 65px);
+  font-weight: 700;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.sale-hero h1 span {
+  color: var(--sale-green);
+}
+
+.sale-hero__content > p {
+  max-width: 330px;
+  margin: 14px 0 17px;
+
+  color: var(--sale-white);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.sale-hero__decoration {
+  position: absolute;
+  top: -15%;
+  right: 0;
+
+  width: 65px;
+  height: 130%;
+
+  background: var(--sale-green);
+  opacity: 0.95;
+
+  transform: skew(-25deg) translateX(20px);
+}
+
+
+/* ============================================================
+   2. TECNOLOGÍA
+   ============================================================ */
+
+.sale-technology {
+  padding: 25px clamp(24px, 5vw, 75px) 20px;
+
+  background: var(--sale-dark);
+  color: var(--sale-white);
+}
+
+.sale-technology__top {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 28px;
+
+  max-width: var(--sale-container);
+  margin: 0 auto 22px;
+}
+
+.sale-technology__copy h2 {
+  margin: 0 0 9px;
+  font-family: var(--font-condensed, "Oswald", sans-serif);
+  font-size: clamp(24px, 2.7vw, 36px);
+  line-height: 1.05;
+}
+
+.sale-technology__copy h2 span {
+  color: var(--sale-green);
+}
+
+.sale-technology__copy p {
+  max-width: 400px;
+  margin: 0;
+
+  color: #c3c9c9;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.sale-technology__image {
+  width: 100%;
+  height: 145px;
+
+  border-radius: 8px;
+}
+
+.sale-technology__image .sale-image__placeholder {
+  background: linear-gradient(120deg, #263337, #566b68);
+}
+
+/* Beneficios */
+
+.sale-benefits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+
+  max-width: var(--sale-container);
+  margin: 0 auto;
+
+  padding-top: 17px;
+  border-top: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.sale-benefit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+.sale-benefit__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 35px;
+  height: 35px;
+  margin-bottom: 5px;
+
+  color: var(--sale-yellow);
+}
+
+.sale-icon {
+  width: 25px;
+  height: 25px;
+}
+
+.sale-benefit h3,
+.sale-benefit p {
+  margin: 0;
+  font-size: 11px;
+}
+
+.sale-benefit h3 {
+  color: var(--sale-white);
+  font-weight: 700;
+}
+
+.sale-benefit p {
+  margin-top: 2px;
+  color: #bfc5c5;
+}
+
+
+/* ============================================================
+   3. CATÁLOGO DE GENERADORES
+   ============================================================ */
+
+.sale-catalog {
+  position: relative;
+
+  padding: 25px clamp(24px, 5vw, 75px) 20px;
+
+  background: #101617;
+  color: var(--sale-white);
+}
+
+.sale-catalog__heading {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.sale-catalog__heading .sale-section-label {
+  margin-bottom: 2px;
+}
+
+.sale-catalog__heading h2 {
+  margin: 0;
+
+  font-family: var(--font-condensed, "Oswald", sans-serif);
+  font-size: clamp(22px, 2.4vw, 30px);
+  line-height: 1.05;
+}
+
+.sale-catalog__heading h2 span {
+  color: var(--sale-green);
+}
+
+.sale-catalog__heading > p {
+  margin: 6px 0 0;
+
+  color: #c1c7c7;
+  font-size: 11px;
+}
+
+
+/* Carrusel */
+
+.sale-carousel {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sale-carousel__track {
+  display: flex;
+  align-items: stretch;
+  gap: 14px;
+
+  width: 100%;
+  padding: 5px 2px 10px;
+
+  overflow-x: auto;
+
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+
+  scrollbar-width: none;
+}
+
+.sale-carousel__track::-webkit-scrollbar {
+  display: none;
+}
+
+.generator-card {
+  flex: 0 0 calc((100% - 28px) / 3);
+
+  min-width: 0;
+  padding: 9px;
+
+  border-radius: 8px;
+
+  background: var(--sale-white);
+  color: var(--sale-text);
+
+  text-align: center;
+
+  scroll-snap-align: center;
+
+  transition: transform 0.25s ease;
+}
+
+.generator-card:hover {
+  transform: translateY(-3px);
+}
+
+.generator-card__image {
+  width: 100%;
+  height: 115px;
+
+  margin-bottom: 7px;
+
+  border-radius: 5px;
+}
+
+.generator-card__image .sale-image__placeholder {
+  background: linear-gradient(135deg, #d6dcda, #85938b);
+  color: #28312d;
+}
+
+.generator-card h3 {
+  margin: 0;
+
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.generator-card__description {
+  display: none;
+  margin: 5px 0 0;
+
+  color: #626262;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+
+/* Flechas */
+
+.sale-carousel__arrow {
+  position: absolute;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 28px;
+  height: 28px;
+
+  border: 1px solid rgba(253, 208, 0, 0.65);
+  border-radius: 50%;
+
+  background: rgba(16, 22, 23, 0.9);
+  color: var(--sale-yellow);
+
+  font-size: 23px;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.sale-carousel__arrow:hover {
+  background: var(--sale-yellow);
+  color: var(--sale-black);
+}
+
+.sale-carousel__arrow--left {
+  left: -38px;
+}
+
+.sale-carousel__arrow--right {
+  right: -38px;
+}
+
+
+/* Indicadores */
+
+.sale-carousel__indicators {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+
+  margin-top: 8px;
+}
+
+.sale-carousel__indicators span {
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+  background: #737c7c;
+}
+
+.sale-carousel__indicators .is-active {
+  width: 15px;
+  border-radius: 10px;
+  background: var(--sale-yellow);
+}
+
+
+/* ============================================================
+   4. SOSTENIBILIDAD
+   ============================================================ */
+
+.sale-sustainability {
+  position: relative;
+  isolation: isolate;
+
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+
+  min-height: 190px;
+
+  overflow: hidden;
+
+  background: #edf1e6;
+  color: var(--sale-text);
+}
+
+.sale-sustainability__image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+}
+
+.sale-sustainability__image .sale-image__placeholder {
+  background: linear-gradient(120deg, #304c2d, #9eae7a);
+}
+
+.sale-sustainability::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+
+  content: "";
+
+  background: linear-gradient(
+    90deg,
+    rgba(12, 29, 16, 0.12) 0%,
+    rgba(238, 241, 230, 0.88) 39%,
+    rgba(238, 241, 230, 0.98) 100%
+  );
+}
+
+.sale-sustainability__decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 70px;
+  height: 70px;
+  margin-left: 20%;
+
+  color: var(--sale-green);
+}
+
+.sale-sustainability__decoration .sale-icon {
+  width: 55px;
+  height: 55px;
+}
+
+.sale-sustainability__content {
+  padding: 22px 25px 22px 0;
+}
+
+.sale-sustainability__content h2 {
+  margin: 0 0 8px;
+
+  font-family: var(--font-condensed, "Oswald", sans-serif);
+  font-size: clamp(20px, 2vw, 28px);
+  line-height: 1.05;
+}
+
+.sale-sustainability__content h2 span {
+  color: #769e1d;
+}
+
+.sale-sustainability__content p {
+  max-width: 430px;
+  margin: 0 0 10px;
+
+  color: #505a50;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.sale-button--small {
+  min-height: 30px;
+  padding: 7px 12px;
+  font-size: 10px;
+}
+
+
+/* ============================================================
+   5. PROYECTOS
+   ============================================================ */
+
+.sale-projects {
+  padding: 24px clamp(24px, 5vw, 75px) 27px;
+
+  background: #ffffff;
+}
+
+.sale-projects__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  max-width: var(--sale-container);
+  margin: 0 auto 15px;
+}
+
+.sale-projects__heading h2 {
+  margin: 0;
+
+  font-family: var(--font-condensed, "Oswald", sans-serif);
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+.sale-projects__heading p {
+  margin: 4px 0 0;
+
+  color: #686868;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.sale-projects__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  flex-shrink: 0;
+
+  color: #638b0c;
+  font-size: 11px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.sale-projects__link span {
+  font-size: 19px;
+}
+
+.sale-projects__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+
+  max-width: var(--sale-container);
+  margin: 0 auto;
+}
+
+.sale-project-card {
+  min-width: 0;
+}
+
+.sale-project-card__image {
+  width: 100%;
+  height: 120px;
+
+  border-radius: 6px;
+}
+
+.sale-project-card__image .sale-image__placeholder {
+  background: linear-gradient(135deg, #52615d, #a1a78c);
+}
+
+.sale-project-card h3 {
+  margin: 6px 0 0;
+
+  color: #242424;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* ============================================================
+   6. CTA FINAL
+   ============================================================ */
+
+.sale-cta {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 245px;
+  padding: 30px clamp(24px, 5vw, 75px);
+
+  overflow: hidden;
+
+  background: #263235;
+}
+
+.sale-cta__image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+}
+
+.sale-cta__image .sale-image__placeholder {
+  background: linear-gradient(90deg, #172022, #526166);
+}
+
+.sale-cta__overlay {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(7, 7, 7, 0.95) 0%,
+    rgba(7, 7, 7, 0.78) 37%,
+    rgba(7, 7, 7, 0.12) 100%
+  );
+}
+
+.sale-cta__content {
+  width: 100%;
+  max-width: var(--sale-container);
+  margin: 0 auto;
+}
+
+.sale-cta__content h2 {
+  margin: 0;
+
+  color: var(--sale-white);
+
+  font-family: var(--font-condensed, "Oswald", sans-serif);
+  font-size: clamp(23px, 2.6vw, 34px);
+  line-height: 1.05;
+}
+
+.sale-cta__content p {
+  max-width: 350px;
+  margin: 9px 0 12px;
+
+  color: #e2e4e4;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+
+/* ============================================================
+   7. TABLETS
+   ============================================================ */
+
+@media (max-width: 900px) {
+
+  .sale-hero {
+    min-height: 360px;
   }
 
-  /*===================================================================
-    1.HERO
-    =================================================================*/
-    .sale-hero{
-        position: relative;
-        isolation: isolate;
-        display: flex;
-        align-items: center;
-        min-height: 420px;
-        padding: 55px clamp(25px, 5vw, 75px);
-        overflow: hidden;
-        background: #20292c;
-    }
+  .sale-technology__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
 
-    .sale-hero__image{
-        position: absolute;
-        z-index: -2;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-    }
+  .sale-technology__image {
+    height: 125px;
+  }
 
-    .sale-hero__image .sale-image__placeholder {
-        background: linear-gradient(90deg, #11191d, #52636a 60%, #283333);
-    }
+  .generator-card {
+    flex-basis: calc((100% - 14px) / 2);
+  }
 
-    .sale-hero__overlay{
-        position:absolute;
-        z-index: -1;
-        inset: 0;
-        background: linear-gradient(
-            90deg,
-            rgda(7,7,7, 0.93) 0%,
-            rgda(7,7,7, 0.78) 35%,
-            rgda(7,7,7, 0.26) 70%,
-            rgda(7,7,7, 0.08) 100%
-        );
-    }
+  .sale-carousel__arrow--left {
+    left: -14px;
+  }
 
-    .sale-hero__content{
-        position: relative;
-        z-index: 2;
-        width: 100%;
-        max-width: var(--sale-container);
-        margin: 0 auto;
-    }
+  .sale-carousel__arrow--right {
+    right: -14px;
+  }
 
-    .sale-eyebrow {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        margin-bottom: 12px;
-        color: var(--sale-white);
-        font-family: var(--font-condensed, "Oswald", sans-serif);
-        font-size: 14px;
-        font-weight:700;
-    }
+  .sale-project-card__image {
+    height: 105px;
+  }
 
-    .sale-eyebrow__line {
-        width: 4px;
-        height: 15px;
-        background: var(--sale-yellow);
-        transform: skew(-20deg);
-    }
+  .sale-sustainability {
+    min-height: 165px;
+  }
 
-    .sale-hero h1 {
-        margin: 0;
-        color: var(--sale-white);
-        font-family : var(--font-condensed, "Oswald", sans-serif);
-        font-size: clamp(40px, 5vw, 65px);
-        font-weight: 700;
-        line-height: 0.95;
-        text-transform: uppercase;
-    }
-
-    .sale-hero h1 span{
-        color: var(--sale-green);
-    }
-
-    .sale-hero__content > p {
-        max-width: 330px;
-        margin: 14px 0 17px;
-        color: var(--sale-white);
-        font-size: 13px;
-        line-height: 1.5;
-    }
-
-    .sale-hero__decoration {
-        position: absolute;
-        top: -15%;
-        right: 0;
-        width : 65px;
-        height: 130%;
-        background: var(--sale-green);
-        opacity: 0.95;
-        transform: skew(-25deg) translateX(20px);
-    }
-
- /* =================================================================
-    2.TECNOLOGÍA
-    ==============================================================*/
-
-    .sale-technology{
-        padding: 25px clamp(24px, 5vw, 75px) 20px;
-        background: var(--sale-dark);
-        color: var(--sale-white);
-    }
-
-    .sale-technology__top {
-        display: grid;
-        grid-template-columns: 0.9fr 1.1fr;
-        align-items: center;
-        gap: 28px;
-        max-width:var(--sale-container);
-        margin: 0 auto 22px;
-    }
-
-    .sale-technology__copy h2 {
-        margin: 0 0 9px;
-        font-family: var(--font-condensed , "Oswald", sans-serif);
-        font-size: clamp(24px, 2.7vw, 36px);
-        line-height: 1.05;
-    }
-
-    .sale-technology__copy h2 span{
-        color: var(--sale-green);
-    }
-
-    .sale-technology__copy p{
-        max-width: 400px;
-        margin: 0;
-        color: #c3c9c9;
-        font-size: 12px;
-        line-height: 1.55;
-    }
-
-    .sale-technology__image {
-        width: 100%;
-        height: 145px;
-        border-radius: 8px;
-    }
-
-    .sale-technology__image .image__placeholder{
-        background: linear-gradient(120deg, #263337, #566b68);
-    }
-
-    .sale-benefits {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
-        max-width: var(--sale-container);
-        margin: 0 auto;
-        padding-top: 17px;
-        border-top: 1px solid rgda(255,255,255, 0.13);
-    }
-
-    .sale-benefit {
-        display: flex;
-        flex-direction:column;
-        align-items: center;
-        text-align: center;
-    }
-
-    .sale-benefit_icon {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 35px;
-        height: 35px;
-        margin-bottom: 5px;
-        color: var(--sale-yellow);
-    }
-
-    .sale-icon {
-        width: 25px;
-        height: 25px;
-    }
-
-    .sale-benefit h3,
-    .sale-benefit p {
-        margin: 0;
-        font-size: 11px;
-    }
-
-    .sale-benefit p {
-        margin-top : 2px;
-        color: #bfc5c5;
-    }
-
-    /*======================================================
-      3. CATÁLOGO DE GENERADORES
-    ======================================================*/
-
-    .sale-catalog {
-        position:relative;
-        padding: 25px clamp(24px , 5vw, 75px) 20px;
-        background: #101617;
-        color: var(--sale-white);
-    }
-
-    .sale-catalog__heading {
-        text-align : center;
-        margin-bottom: 16px;
-    }
-
-    .sale-catalog__heading .sale-section-label {
-        margin-bottom: 2px;
-    }
-
-    .sale-catalog__heading h2 {
-        margin: 0;
-        font-family: var(--font-condensed, "Oswald", sans-serif);
-        font-size: clamp(22px , 2.4vw, 30px);
-        line-height: 1.05;
-    }
-
-    .sale-catalog__heading h2 span {
-        color:var(--sale-green);
-    }
-
-    .sale-catalog__heading > p {
-        margin: 6px 0 0;
-        color: #c1c7c7;
-        font-size: 11px;
-    }
-
-    .sale-carousel {
-        position: relative ;
-        display: flex;
-        align-items: center;
-        max-width: 1100px;
-        margin: 0 auto;
-    }
-
-    .sale-carousel__track {
-        display: flex;
-        align-items: stretch;
-        gap: 14px;
-        width: 100%;
-        padding: 5px 2px 10px;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        scroll-behavior: smooth;
-        scrollbar-width: none;
-    }
-
-    .sale-carousel__track::-webkit-scrollbar {
-        display: none;
-    }
-
-    .generator-card {
-        flex: 0 0 calc((100% - 28px) / 3);
-        min-width: 0;
-        padding: 9px;
-        border-radius: 8px;
-        background: var(--sale-white);
-        color: var(--sale-text);
-        text-align: center;
-        scroll-snap-align: center;
-        transition: transform 0.25s ease;
-    }
-
-    .generator-card:hover{
-        transform: translateY(-3px);
-    }
-
-    .generator-card__image {
-        width: 100%;
-        height: 115px;
-        margin-bottom : 7px;
-        border-radius: 5px;
-    }
-
-    .generaotr-card__image .sale-image__placeholder {
-        background: linear-gradient(135deg, #d6dcda, #85938b);
-        color: #28312d;
-    }
+}
 
 
+/* ============================================================
+   8. MÓVILES
+   ============================================================ */
+
+@media (max-width: 600px) {
+
+  /* HERO */
+
+  .sale-hero {
+    min-height: 195px;
+    padding: 25px 17px;
+  }
+
+  .sale-hero__overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(7, 7, 7, 0.94),
+      rgba(7, 7, 7, 0.65) 55%,
+      rgba(7, 7, 7, 0.15)
+    );
+  }
+
+  .sale-eyebrow {
+    margin-bottom: 5px;
+    font-size: 11px;
+  }
+
+  .sale-hero h1 {
+    font-size: clamp(27px, 7.4vw, 35px);
+    line-height: 0.94;
+  }
+
+  .sale-hero__content > p {
+    max-width: 190px;
+    margin: 7px 0 8px;
+    font-size: 9px;
+    line-height: 1.35;
+  }
+
+  .sale-button {
+    min-height: 27px;
+    padding: 6px 9px;
+    gap: 7px;
+    font-size: 8px;
+  }
+
+  .sale-button span {
+    font-size: 13px;
+  }
+
+  .sale-hero__decoration {
+    width: 30px;
+  }
+
+
+  /* TECNOLOGÍA */
+
+  .sale-technology {
+    padding: 14px 10px 12px;
+  }
+
+  .sale-technology__top {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 8px;
+
+    margin-bottom: 10px;
+  }
+
+  .sale-technology__copy .sale-section-label {
+    margin-bottom: 3px;
+    font-size: 9px;
+  }
+
+  .sale-technology__copy h2 {
+    margin-bottom: 5px;
+    font-size: clamp(17px, 4.5vw, 22px);
+    line-height: 1.03;
+  }
+
+  .sale-technology__copy p {
+    font-size: 8px;
+    line-height: 1.4;
+  }
+
+  .sale-technology__image {
+    height: 88px;
+    border-radius: 5px;
+  }
+
+  .sale-benefits {
+    gap: 4px;
+    padding-top: 10px;
+  }
+
+  .sale-benefit__icon {
+    width: 25px;
+    height: 25px;
+    margin-bottom: 3px;
+  }
+
+  .sale-icon {
+    width: 19px;
+    height: 19px;
+  }
+
+  .sale-benefit h3,
+  .sale-benefit p {
+    font-size: 7px;
+  }
+
+
+  /* CATÁLOGO */
+
+  .sale-catalog {
+    padding: 13px 28px 12px;
+  }
+
+  .sale-catalog__heading {
+    margin-bottom: 9px;
+  }
+
+  .sale-catalog__heading .sale-section-label {
+    font-size: 8px;
+  }
+
+  .sale-catalog__heading h2 {
+    font-size: 19px;
+  }
+
+  .sale-catalog__heading > p {
+    margin-top: 3px;
+    font-size: 8px;
+  }
+
+  .sale-carousel__track {
+    gap: 8px;
+    padding: 3px 0 5px;
+  }
+
+  .generator-card {
+    flex: 0 0 calc((100% - 16px) / 3);
+    padding: 5px;
+    border-radius: 5px;
+  }
+
+  .generator-card__image {
+    height: 62px;
+    margin-bottom: 4px;
+  }
+
+  .generator-card h3 {
+    font-size: 8px;
+  }
+
+  .generator-card__description {
+    display: none;
+  }
+
+  .sale-carousel__arrow {
+    width: 20px;
+    height: 20px;
+    font-size: 17px;
+  }
+
+  .sale-carousel__arrow--left {
+    left: -23px;
+  }
+
+  .sale-carousel__arrow--right {
+    right: -23px;
+  }
+
+  .sale-carousel__indicators {
+    gap: 4px;
+    margin-top: 4px;
+  }
+
+  .sale-carousel__indicators span {
+    width: 4px;
+    height: 4px;
+  }
+
+  .sale-carousel__indicators .is-active {
+    width: 11px;
+  }
+
+
+  /* SOSTENIBILIDAD */
+
+  .sale-sustainability {
+    grid-template-columns: 0.75fr 1.25fr;
+    min-height: 100px;
+  }
+
+  .sale-sustainability::before {
+    background: linear-gradient(
+      90deg,
+      rgba(20, 45, 23, 0.10),
+      rgba(238, 241, 230, 0.90) 38%,
+      rgba(238, 241, 230, 0.98)
+    );
+  }
+
+  .sale-sustainability__decoration {
+    width: 35px;
+    height: 35px;
+    margin-left: 25%;
+  }
+
+  .sale-sustainability__decoration .sale-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .sale-sustainability__content {
+    padding: 10px 8px 10px 0;
+  }
+
+  .sale-sustainability__content h2 {
+    margin-bottom: 4px;
+    font-size: 14px;
+  }
+
+  .sale-sustainability__content p {
+    margin-bottom: 5px;
+    font-size: 7px;
+    line-height: 1.35;
+  }
+
+  .sale-button--small {
+    min-height: 21px;
+    padding: 4px 7px;
+    font-size: 7px;
+  }
+
+
+  /* PROYECTOS */
+
+  .sale-projects {
+    padding: 12px 10px 14px;
+  }
+
+  .sale-projects__heading {
+    margin-bottom: 8px;
+  }
+
+  .sale-projects__heading h2 {
+    font-size: 14px;
+  }
+
+  .sale-projects__heading p {
+    margin-top: 3px;
+    font-size: 7px;
+  }
+
+  .sale-projects__link {
+    gap: 4px;
+    font-size: 8px;
+  }
+
+  .sale-projects__link span {
+    font-size: 13px;
+  }
+
+  .sale-projects__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .sale-project-card__image {
+    height: 54px;
+    border-radius: 4px;
+  }
+
+  .sale-project-card h3 {
+    margin-top: 4px;
+    font-size: 7px;
+    line-height: 1.2;
+  }
+
+
+  /* CTA FINAL */
+
+  .sale-cta {
+    min-height: 155px;
+    padding: 18px 14px;
+  }
+
+  .sale-cta__overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(7, 7, 7, 0.96),
+      rgba(7, 7, 7, 0.75) 48%,
+      rgba(7, 7, 7, 0.15)
+    );
+  }
+
+  .sale-cta__content h2 {
+    font-size: 18px;
+    line-height: 1.05;
+  }
+
+  .sale-cta__content p {
+    max-width: 190px;
+    margin: 6px 0 8px;
+    font-size: 8px;
+    line-height: 1.35;
+  }
+
+}
+
+
+/* ============================================================
+   9. ACCESIBILIDAD
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sale-page *,
+  .sale-page *::before,
+  .sale-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}
